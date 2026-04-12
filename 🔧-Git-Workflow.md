@@ -1,7 +1,3 @@
-# 🔧 Git Workflow
-
----
-
 ## 📌 Overview
 
 The team uses GitHub to manage version control and collaboration throughout the project. A structured Git workflow ensures that all changes are tracked, contributions are clearly visible, and the codebase remains stable.
