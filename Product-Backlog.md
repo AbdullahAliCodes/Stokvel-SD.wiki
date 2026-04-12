@@ -10,9 +10,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design signup UI | Roko | Complete |
-| Implement signup form | Ayesha | Complete |
-| Validate user input | Sebastian | In Progress |
+| Design signup UI | | Complete |
+| Implement signup form | | Complete |
+| Validate user input | | In Progress |
 
 ---
 
@@ -22,9 +22,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design login UI | Ebi | Complete |
-| Implement login logic | Roko | Complete |
-| Connect login to dashboard | Ayesha | In Progress |
+| Design login UI | | Complete |
+| Implement login logic | | Complete |
+| Connect login to dashboard | | In Progress |
 
 ---
 
@@ -34,9 +34,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Build dashboard UI | Sebastian | Complete |
-| Display contribution data | Ayesha | In Progress |
-| Link user to dashboard | Roko | Complete |
+| Build dashboard UI | | Complete |
+| Display contribution data | | In Progress |
+| Link user to dashboard | | Complete |
 
 ---
 
@@ -46,8 +46,8 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design application form | Ebi | Complete |
-| Implement form submission | Sebastian | In Progress |
-| Store application data | Roko | Not Started |
+| Design application form | | Complete |
+| Implement form submission | | In Progress |
+| Store application data | | Not Started |
 
 ---
