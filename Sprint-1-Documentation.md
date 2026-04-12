@@ -115,7 +115,6 @@ The team used Discord to conduct daily Scrum discussions, where members shared p
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1077611a-7cc9-418c-afa9-0b8ac9fb0db5" />
 )
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2ae16078-0e57-443f-b57d-5f171ef369c8" />
 
 ---
 
