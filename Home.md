@@ -1,4 +1,4 @@
-# 🪙 Stokvel App Wiki
+# 🪙 StokGeld App Wiki
 
 Welcome to the **Stokvel App Wiki** — your central hub for the development, architecture, and documentation of our stokvel management platform.
 
