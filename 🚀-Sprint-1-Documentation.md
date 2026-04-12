@@ -1,8 +1,4 @@
-# 🚀 Sprint 1 Documentation
-
----
-
-## 📌 Sprint Goal
+# 📌 Sprint Goal
 
 The goal of Sprint 1 was to develop a functional prototype of the StokGeld platform. The focus was on implementing core user interactions, including account access, role-based dashboards, and initial stokvel management features.
 
@@ -10,7 +6,7 @@ This sprint aimed to establish a strong foundation for the system by demonstrati
 
 ---
 
-## 🧠 System Overview
+# 🧠 System Overview
 
 StokGeld is a web-based stokvel management system that allows users to create and manage savings groups digitally.
 
@@ -23,7 +19,7 @@ The system supports structured interaction between users and stokvel groups, ens
 
 ---
 
-## 🛠️ Features Implemented in Sprint 1
+# 🛠️ Features Implemented in Sprint 1
 
 The following core features were implemented:
 
@@ -36,7 +32,7 @@ The following core features were implemented:
 
 ---
 
-## 🔗 Linked Documentation
+# 🔗 Linked Documentation
 
 The following pages provide more detailed information:
 
@@ -47,7 +43,7 @@ The following pages provide more detailed information:
 
 ---
 
-## ⚙️ System Design Approach
+# ⚙️ System Design Approach
 
 The system is currently implemented as a frontend-driven prototype, supported by a backend structure using Express.js and Supabase for future integration.
 
@@ -59,7 +55,7 @@ Authentication and database interactions are simplified in this sprint to focus 
 
 ---
 
-## 🧪 Testing Approach
+# 🧪 Testing Approach
 
 User Acceptance Tests (UATs) were defined for each user story to verify system functionality.
 
@@ -69,7 +65,7 @@ Detailed test cases are available in the [Testing](Testing) page.
 
 ---
 
-## 🚧 Limitations
+# 🚧 Limitations
 
 The following features are not fully implemented in Sprint 1:
 
@@ -82,7 +78,7 @@ These will be addressed in future sprints.
 
 ---
 
-## 🔄 Challenges & Decisions
+# 🔄 Challenges & Decisions
 
 A key challenge during Sprint 1 was balancing system complexity with time constraints. To address this, the team focused on building a working prototype rather than a fully integrated system.
 
@@ -90,7 +86,7 @@ Authentication was simplified to allow focus on user interaction and role-based 
 
 ---
 
-## 👥 Team Contributions (Summary)
+# 👥 Team Contributions (Summary)
 
 Each team member contributed to different components of the system, including frontend development, backend setup, documentation, and testing.
 
@@ -98,7 +94,7 @@ Detailed task allocation and progress tracking are available in the [Product Bac
 
 ---
 
-## ✅ Conclusion
+# ✅ Conclusion
 
 Sprint 1 successfully delivered a working prototype of the StokGeld platform. The system demonstrates key user interactions, including login, role-based access, and stokvel management functionality.
 
