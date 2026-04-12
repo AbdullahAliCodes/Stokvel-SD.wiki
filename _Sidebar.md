@@ -3,7 +3,9 @@
 - [Home](Home)
 - [Sprint 1 Documentation](Sprint-1-Documentation)
 - [User Stories](User-Stories)
+- [Product Backlog](Product-Backlog)
 - [System Design](System-Design)
+- [Testing](Testing)
 
 ---
 
