@@ -6,6 +6,7 @@
 - [Product Backlog](Product-Backlog)
 - [System Design](System-Design)
 - [Testing](Testing)
+- [Individual Retrospectives](Individual-Retrospectives)
 
 ---
 
