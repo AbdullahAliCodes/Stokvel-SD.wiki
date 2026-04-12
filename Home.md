@@ -29,7 +29,7 @@ Follow these steps to get a local instance of StokGeld up and running for develo
 ### 2. Clone Repository
 
 ```bash
-git clone [https://github.com/YOUR_TEAM_NAME/stokgeld-dashboard.git](https://github.com/YOUR_TEAM_NAME/stokgeld-dashboard.git)
+git clone [https://github.com/AbdullahAliCodes/Stokvel-SD.git](https://github.com/AbdullahAliCodes/Stokvel-SD.git)
 cd stokgeld-dashboard
 ```
 
