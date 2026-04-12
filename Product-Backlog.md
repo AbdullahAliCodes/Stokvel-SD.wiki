@@ -10,9 +10,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design signup UI | | Complete |
-| Implement signup form | | Complete |
-| Validate user input | | In Progress |
+| Design signup UI | Taskeen + Muhammed| Complete |
+| Implement signup form | Taskeen + Muhammed| Complete |
+| Validate user input |Abdullah | Complete|
 
 ---
 
@@ -22,9 +22,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design login UI | | Complete |
-| Implement login logic | | Complete |
-| Connect login to dashboard | | In Progress |
+| Design login UI |Taskeen + Muhammed | Complete |
+| Implement login logic |Imaan | Complete |
+| Connect login to dashboard |Abdullah | Complete|
 
 ---
 
@@ -34,9 +34,9 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Build dashboard UI | | Complete |
-| Display contribution data | | In Progress |
-| Link user to dashboard | | Complete |
+| Build dashboard UI |Roko + Akshat| Complete |
+| Display contribution data |Akshat | Complete|
+| Link user to dashboard |Abdullah | Complete |
 
 ---
 
@@ -46,8 +46,8 @@ The product backlog contains all user stories for Sprint 1, broken down into sma
 
 | Task | Assigned To | Status |
 |------|------------|--------|
-| Design application form | | Complete |
-| Implement form submission | | In Progress |
-| Store application data | | Not Started |
+| Design application form |Imaan + Abdullah | Complete |
+| Implement form submission |Abdullah| Complete|
+| Store application data |Imaan | Complete|
 
 ---
