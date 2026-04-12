@@ -1,5 +1,27 @@
-Welcome to the Stokvel Management Platform Wiki — the central hub for the development, system architecture, and documentation of our web-based stokvel application.
+# 🪙 Stokvel App Wiki
 
-This project is designed to digitise and enhance traditional stokvel practices by providing a structured platform for managing savings groups. Users are able to create and join stokvels, track contributions, manage payouts, and interact through clearly defined roles such as Admin, Treasurer, and Member.
+Welcome to the **Stokvel App Wiki** — your central hub for the development, architecture, and documentation of our stokvel management platform.
 
-The system focuses on transparency, efficiency, and accessibility, enabling users to manage multiple stokvel groups within a single platform. Through a combination of intuitive user interfaces and role-based interaction, the application improves financial tracking, accountability, and overall group coordination.
+This project is designed to modernise traditional stokvel systems by allowing users to create, join, and manage savings groups digitally.
+
+---
+
+## 📚 Documentation
+
+- [Home](Home)
+- [Sprint 1 Documentation](Sprint-1-Documentation)
+- [User Stories](User-Stories)
+- [System Design](System-Design)
+- [Feature Documentation](Feature-Documentation)
+
+---
+
+## 🛠️ Development & Methodology
+
+- [Development Plan](Development-Plan)
+- [Working Plan](Working-Plan)
+- [Tech Stack](Tech-Stack)
+- [Git Workflow](Git-Workflow)
+- [Scrum Methodology](Scrum-Methodology)
+
+---
