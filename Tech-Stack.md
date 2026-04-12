@@ -1,6 +1,6 @@
 # ⚙️ Tech Stack
 
-The Sawubona Stokvel project leverages a modern technology stack across the frontend, backend, database, and deployment environments. This section outlines the key technologies and their roles within our system.
+The StokGeld project leverages a modern technology stack across the frontend, backend, database, and deployment environments. This section outlines the key technologies and their roles within our system.
 
 ---
 
