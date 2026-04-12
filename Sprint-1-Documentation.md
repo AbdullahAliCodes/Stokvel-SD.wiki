@@ -107,7 +107,7 @@ Detailed task allocation and progress tracking are available in the [Product Bac
 
 The team followed Scrum methodology throughout Sprint 1, including sprint planning, daily scrums, backlog refinement, and retrospective meetings.
 
-Evidence of Scrum activities is provided in the [Scrum Methodology](Scrum-Methodology) page.
+Evidence of Scrum activities:
 
 ---
 
