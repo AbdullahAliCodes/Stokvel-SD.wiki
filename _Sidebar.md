@@ -12,7 +12,6 @@
 
 ## 🛠️ Development & Methodology
 
-- [Development Plan](Development-Plan)
 - [Tech Stack](Tech-Stack)
 - [Git Workflow](Git-Workflow)
 - [Scrum Methodology](Scrum-Methodology)
