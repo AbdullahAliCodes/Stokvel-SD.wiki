@@ -112,7 +112,9 @@ The team followed Scrum methodology throughout Sprint 1, including sprint planni
 The team used Discord to conduct daily Scrum discussions, where members shared progress updates, discussed upcoming tasks, and resolved blockers.
 
 ![Discord Daily Scrum Chat]
-<img src="<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8e116ae-265b-4ddf-abaa-c0e3ff0d3175" />" width="400"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e8e116ae-265b-4ddf-abaa-c0e3ff0d3175" width="400" alt="Discord Daily Scrum Chat"/>
+</p>
 
 
 
