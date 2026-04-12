@@ -1,0 +1,120 @@
+# 🚀 Sprint 1 Documentation
+
+---
+
+## 📌 Sprint Goal
+
+The goal of Sprint 1 was to develop a functional prototype of the StokGeld platform. The focus was on implementing core user interactions, including account access, role-based dashboards, and initial stokvel registration functionality.
+
+This sprint aimed to establish a strong foundation for the system by demonstrating how users interact with the platform and validating key design decisions.
+
+---
+
+## 🧠 System Overview
+
+StokGeld is a web-based stokvel management system that allows users to create and manage savings groups digitally.
+
+The system supports different user roles:
+
+- **Admin** – manages stokvel groups and members  
+- **Treasurer** – registers stokvels and manages contributions  
+- **Member** – tracks contributions via the dashboard  
+
+Users interact with the system through a structured interface that ensures clear role-based functionality.
+
+---
+
+## 🛠️ Features Implemented in Sprint 1
+
+The following features were implemented:
+
+- User account creation (basic / simulated authentication)
+- User login functionality
+- Role-based dashboard access
+- Stokvel application/registration process
+- Display of contribution tracking on dashboard
+- Navigation between core pages
+
+---
+
+## 🔗 Linked Documentation
+
+Detailed information is available in the following pages:
+
+- [User Stories](User-Stories)
+- [Product Backlog](Product-Backlog)
+- [System Design](System-Design)
+- [Testing](Testing)
+
+---
+
+## ⚙️ System Design Approach
+
+The system follows a client-server architecture:
+
+- **Frontend:** React-based user interface  
+- **Backend:** Express.js API (partially implemented)  
+- **Database:** Supabase (PostgreSQL with Row Level Security)  
+
+During Sprint 1, some backend functionality is simplified to focus on demonstrating system flow and user interaction.
+
+---
+
+## 🧪 Testing Approach
+
+Each user story has associated User Acceptance Tests (UATs) written in the **Given–When–Then** format.
+
+A user story is considered complete only if it satisfies its acceptance tests.
+
+Full test cases are available in the [Testing](Testing) page.
+
+---
+
+## 🚧 Limitations
+
+The following features are not fully implemented in Sprint 1:
+
+- Full authentication system (Supabase Auth not fully integrated)
+- Complete database integration across all features
+- Real payment processing
+- Notifications and reminders
+
+These will be addressed in future sprints.
+
+---
+
+## 🔄 Challenges & Decisions
+
+One of the main challenges in Sprint 1 was balancing system complexity with limited time.
+
+To address this:
+- Authentication was simplified to focus on user interaction
+- Core features were prioritised over full system integration
+
+This allowed the team to deliver a working prototype while still demonstrating key system behaviour.
+
+---
+
+## 👥 Team Contributions (Summary)
+
+Each team member contributed to different parts of the system, including frontend development, backend setup, documentation, and testing.
+
+Detailed task allocation and progress tracking are available in the [Product Backlog](Product-Backlog).
+
+---
+
+## 🔁 Scrum Reference
+
+The team followed Scrum methodology throughout Sprint 1, including sprint planning, daily scrums, backlog refinement, and retrospective meetings.
+
+Evidence of Scrum activities is provided in the [Scrum Methodology](Scrum-Methodology) page.
+
+---
+
+## ✅ Conclusion
+
+Sprint 1 successfully delivered a working prototype of the StokGeld platform.
+
+The system demonstrates key functionality, including user login, role-based dashboards, and stokvel registration.
+
+This provides a solid foundation for future sprints, where backend integration and advanced features will be implemented.
