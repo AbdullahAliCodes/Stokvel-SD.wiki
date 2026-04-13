@@ -125,11 +125,11 @@ The team used Discord to conduct daily Scrum discussions, where members shared p
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8e116ae-265b-4ddf-abaa-c0e3ff0d3175" width="400" alt="Discord Daily Scrum Chat"/>
+  <img src="https://cdn.discordapp.com/attachments/1485377831398543562/1492965500395982848/Screenshot_2026-04-05_163539.png?ex=69dde8b9&is=69dc9739&hm=73b592e7fc5b5dfc009b78744911b334ace5c4068c9dcd2e555261373769d66e&" width="400" alt="Discord Daily Scrum Chat"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8e116ae-265b-4ddf-abaa-c0e3ff0d3175" width="400" alt="Discord Daily Scrum Chat"/>
+  <img src="https://cdn.discordapp.com/attachments/1485377831398543562/1492965502153130205/Screenshot_2026-04-12_210849.png?ex=69dde8b9&is=69dc9739&hm=c423e7f609acbddea702b7fba514ecfe23dc84d29defb84572bf33ce641a2d11&" width="400" alt="Discord Daily Scrum Chat"/>
 </p>
 
 ---
