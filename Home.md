@@ -110,4 +110,3 @@ This wiki is your central source of truth for all project documentation. Use the
 
 * **📚 Documentation:** High-level architecture, Database Schemas, and API endpoints.
 * **🛠️ Development:** Git workflow rules (Branching, Pull Requests) and local setup troubleshooting.
-* **👥 Team:** Roles, responsibilities, and contact info.
