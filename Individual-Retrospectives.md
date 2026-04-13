@@ -35,6 +35,17 @@ My work sits in the middle of the system: the Postgres schema and stokvel_member
 
 ## 👤 Abdullah Ali
 
+For Sprint 1, I worked on the following
+- Database setup on Supabase and linking to the backend
+- Authorisation setup on Supabase, with 3 roles: Member, Treasurer & Admin
+- Routes and access setup based on roles. 
+- Deployment to Vercel for frontend & Render for backend
+- Codecov implementation
+- Basic UI and UX contributions and planning
+A lot of my work in this system is overall system design and DevOps setup. My work ties the project together, and allows for us to have continuous integration and deployment. The first challenges I ran into was understanding the user flow and user roles of our app. My team and I overcame this during an early sprint meeting, where we had open discussions as to how our app will work, and the main features and functionality. 
+Initially, I was tasked to setup the basic 
+
+
 ###  
 
 ## 👤 Akshat Arunprasad
