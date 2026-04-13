@@ -14,10 +14,24 @@ One of the challenges I faced was to make sure the UI was user friendly and havi
 ## 👤 Muhammed Ebrahim Suleman
 
 ### 
+So far for this project, I contributed to the UI design of the stokvel management platform, as well as testing support and early-stage project organisation. I worked alongside Taskeen to design the user interface, focusing on creating a clean and intuitive experience for different user roles (members, treasurers, and admins). This required thinking about how users would navigate key features such as contribution tracking, payouts, and meeting management in a simple and accessible way.
+In addition, I assisted with testing, working with Taskeen and Imaan to identify bugs and ensure that implemented features functioned correctly. This helped improve the reliability of the system and highlighted the importance of continuous testing throughout development rather than leaving it until the end.
+At the beginning of the project, I took initiative in setting up Notion as a tool for organising tasks and tracking progress. However, as the project developed, we realised that using GitHub Pages was more easily accessible for documentation. I then adapted to this change and contributed to the transition, which improved how the team managed tasks and tracked progress through commits and backlog updates.
+A challenge that I faced was ensuring that UI design decisions aligned with what was technically feasible within the project scope.
+From this experience, I learned the importance of flexibility, collaboration, and choosing the right tools for a project. I also gained a deeper understanding of how UI design, testing, and development processes work together in an Agile environment.
+Overall, this project strengthened my ability to work within a team, adapt to changes, and contribute meaningfully to different aspects of a system’s development.
 
 ## 👤 Imaan Soloojee
 
 ###
+This sprint I focused on the admin side of stokvel groups and how members are tied to groups in the database. I implemented and wired flows so admins can create and edit stokvels from the dashboard, search users by name and username, and add members with the correct group role. I moved members away from relying on profile email toward username
+
+On the member experience side, I aligned the “My stokvels” list with membership: the dashboard only lists groups the signed-in user belongs to. I also touched related UI copy and navigation so the admin and member paths stay coherent.
+
+The toughest part was getting everything to talk to each other—Supabase permissions , the backend, and the React frontend. I ran into some annoying bugs where a "platform admin" and a "group admin" weren't being treated differently, which broke the UI. I also learned that I need to be stricter with how we handle usernames so admins don't get stuck with "user not found" errors.
+
+If I did this sprint again, I would document who sees what, and when platform admins are auto-added and add one short integration checklist before merging: create group, add member by username, log in as that member, confirm the group appears only for them.
+My work sits in the middle of the system: the Postgres schema and stokvel_members table are the source for who is in a group; the admin API enforces privileged operations; the frontend exposes those operations safely. That connects authentication and profiles on one side to for each dashboard and permissions on the other, so the product behaves like a real stokvel product
 
 ## 👤 Abdullah Ali
 
