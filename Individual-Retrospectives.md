@@ -42,8 +42,9 @@ For Sprint 1, I worked on the following
 - Deployment to Vercel for frontend & Render for backend
 - Codecov implementation
 - Basic UI and UX contributions and planning
-A lot of my work in this system is overall system design and DevOps setup. My work ties the project together, and allows for us to have continuous integration and deployment. The first challenges I ran into was understanding the user flow and user roles of our app. My team and I overcame this during an early sprint meeting, where we had open discussions as to how our app will work, and the main features and functionality. 
-Initially, I was tasked to setup the basic 
+A lot of my work in this system is overall system design and DevOps setup. My work ties the project together, and allows for us to have continuous integration and deployment. The first challenges I ran into was understanding the user flow and user roles of our app. My team and I overcame this during an early sprint meeting, where we had open discussions as to how our app will work, and the main features and functionality. Technically, I did not run into any major roadblocks. The tools that we have chosen are easy to work with, and there is plenty of documentation on how to work with them. 
+As scrum master, I faced some "soft skill" challenges as well. Ensuring each member understands the task at hand, delegating tasks to members, understanding each members strengths and weaknesses and assigning task based on member strengths and interests. Overall, I improved my abilities in this regard during this sprint, and gained confidence in working in a team as a scrum master. 
+For the next sprint, I would spent even more effort in the planning before delegating tasks. We ran into some merge conflicts, and I believe that if we had better planning, and understanding of our detailed approach, these could have been avoided. Each member should have a good understanding of exactly what is expected of them and the feature they are working on - and I believe that this will help to mitigate merge conflicts.
 
 
 ###  
