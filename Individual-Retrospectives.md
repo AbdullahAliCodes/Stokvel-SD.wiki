@@ -36,18 +36,20 @@ My work sits in the middle of the system: the Postgres schema and stokvel_member
 ## 👤 Abdullah Ali
 
 For Sprint 1, I worked on the following
-- Database setup on Supabase and linking to the backend
-- Authorisation setup on Supabase, with 3 roles: Member, Treasurer & Admin
-- Routes and access setup based on roles. 
+- Worked on the DB schema for users and stokvels
+- Built the backend API routes for protected endpoints & created very basic skeleton pages to verify that the role-based UI rendering worked as expected
+- Authorisation setup on Supabase Auth, with 3 roles: Member, Treasurer & Admin
 - Deployment to Vercel for frontend & Render for backend
 - Codecov implementation
 - Basic UI and UX contributions and planning
 
-A lot of my work in this system is overall system design and DevOps setup. My work ties the project together, and allows for us to have continuous integration and deployment. The first challenges I ran into was understanding the user flow and user roles of our app. My team and I overcame this during an early sprint meeting, where we had open discussions as to how our app will work, and the main features and functionality. Technically, I did not run into any major roadblocks. The tools that we have chosen are easy to work with, and there is plenty of documentation on how to work with them. 
+A lot of my work in this system is overall system design and DevOps setup. My work ties the project together, and allows for us to have continuous integration and deployment. The first challenge I ran into was understanding the user flow and user roles of our app. My team and I overcame this during an early sprint meeting, where we had an open discussions as to how our app will work, the main features and functionality and the overall user flow of each role. The database schema is also something that I found initially challenging, what tables to have etc, but again the team and I had an extensive discussion about tables to create and how to lay out the columns (understanding the overall user flow also helped with this).
 
-As scrum master, I faced some "soft skill" challenges as well. Ensuring each member understands the task at hand, delegating tasks to members, understanding each members strengths and weaknesses and assigning task based on member strengths and interests. Overall, I improved my abilities in this regard during this sprint, and gained confidence in working in a team as a scrum master. 
+On the technical side, I did not run into any major roadblocks. The tools that we have chosen are relatively easy to work with, and there is plenty of documentation on how to work with them, which helped substantially in getting everything setup. 
 
-For the next sprint, I would spent even more effort in the planning before delegating tasks. We ran into some merge conflicts, and I believe that if we had better planning, and understanding of our detailed approach, these could have been avoided. Each member should have a good understanding of exactly what is expected of them and the feature they are working on - and I believe that this will help to mitigate merge conflicts.
+As scrum master, I faced some "soft skill" challenges as well. Ensuring each member understands the task at hand, delegating tasks to members, understanding each members strengths and weaknesses and assigning task based on member strengths and interests. Overall, I improved my abilities in this regard during this sprint, and gained some confidence in working in a team as a scrum master.
+
+For the next sprint, I would spend even more effort in the planning before delegating tasks. We ran into some merge conflicts, and I believe that if we had better planning and individual understanding of our detailed approach, these could have been minimized. Each member should have a good understanding of exactly what is expected of them and the feature they are working on - and I believe that this will help to mitigate merge conflicts (overlapping code).
 
 
 ###  
