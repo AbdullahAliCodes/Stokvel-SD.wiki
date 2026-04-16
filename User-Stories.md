@@ -67,3 +67,11 @@ Sprint 2 extends the system by introducing advanced stokvel management, meeting 
 ## 🔗 Note
 
 User Acceptance Tests (UATs) for all user stories are available in the [Testing](Testing) page.
+
+## 🧠 Summary (Sprint 2)
+
+The user stories in Sprint 2 focus on extending the functionality of the StokGeld platform by introducing advanced stokvel management and collaboration features.
+
+This sprint builds on the foundational system by enabling administrators to create and configure stokvel groups, while treasurers and admins can manage meetings through scheduling, agendas, and recorded minutes. Additionally, users are able to join public stokvels, enhancing accessibility and participation within the platform.
+
+Overall, these user stories support the transition from basic system functionality to a more interactive and collaborative platform, improving both usability and real-world applicability.
