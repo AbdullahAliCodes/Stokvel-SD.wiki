@@ -82,7 +82,9 @@ This view describes how the system is deployed.
 
 ### Diagram:
 
-<img src="C:\Users\rvidj\Downloads\Stokvel Group Management-2026-04-17-115201.png" width="500"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f10f875-8057-4494-bb9e-e3165270d208" width="300"/>
+</p>
 
 ---
 
