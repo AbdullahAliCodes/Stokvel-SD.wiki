@@ -30,7 +30,7 @@ The logical view represents the structure of the system and key entities.
 
 ### Diagram:
 
-<img src="PASTE-CLASS-DIAGRAM-HERE" width="500"/>
+<img src="<img width="1986" height="7702" alt="Stokvel Group Management-2026-04-17-115201" src="https://github.com/user-attachments/assets/8c52b104-7af8-4cdd-947f-7094126eacfd" />" width="500"/>
 
 ---
 
