@@ -102,7 +102,9 @@ This view represents key user interactions with the system.
 
 ### Diagram:
 
-<img src="PASTE-USECASE-DIAGRAM-HERE" width="500"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7761a771-a454-4a71-b614-62a6e38fc33f" width="300"/>
+</p>
 
 ---
 
