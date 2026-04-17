@@ -66,7 +66,7 @@ This view describes how components interact during execution.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/81424a22-c59c-4c3b-a9cd-663675988538" width="300"/>
+  <img src="https://github.com/user-attachments/assets/81424a22-c59c-4c3b-a9cd-663675988538" width="500"/>
 </p>
 
 ---
