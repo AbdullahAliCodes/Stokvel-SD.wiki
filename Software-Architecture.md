@@ -31,7 +31,7 @@ The logical view represents the structure of the system and key entities.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8dd7f55-b7c4-4637-9568-44ac7c38d942" width="600"/>
+  <img src="https://github.com/user-attachments/assets/e8dd7f55-b7c4-4637-9568-44ac7c38d942" width="500"/>
 </p>
 ---
 
