@@ -83,7 +83,7 @@ This view describes how the system is deployed.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9f10f875-8057-4494-bb9e-e3165270d208" width="300"/>
+  <img src="https://github.com/user-attachments/assets/0c1496da-f105-4211-b867-49e1bdf2bf88" width="300"/>
 </p>
 
 ---
