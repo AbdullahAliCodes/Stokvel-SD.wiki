@@ -77,7 +77,7 @@ This view describes how the system is deployed.
 
 ### Diagram:
 
-<img src="PASTE-DEPLOYMENT-DIAGRAM-HERE" width="500"/>
+<img src="C:\Users\rvidj\Downloads\Stokvel Group Management-2026-04-17-115201.png" width="500"/>
 
 ---
 
