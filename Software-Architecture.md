@@ -46,7 +46,9 @@ This view shows how the system is structured in terms of components and modules.
 
 ### Diagram:
 
-<img src="PASTE-COMPONENT-DIAGRAM-HERE" width="500"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7c66ae8d-9517-41b7-9ac0-4669fd8ee547" width="300"/>
+</p>
 
 ---
 
@@ -63,7 +65,9 @@ This view describes how components interact during execution.
 
 ### Diagram:
 
-<img src="PASTE-SEQUENCE-DIAGRAM-HERE" width="500"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0495f89-20ab-48f5-a221-ab14ac5020ee" width="300"/>
+</p>
 
 ---
 
