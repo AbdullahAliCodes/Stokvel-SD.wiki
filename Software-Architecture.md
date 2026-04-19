@@ -1,7 +1,7 @@
 # 🏗️ Software Architecture
 
 This page documents the architecture of the StokGeld platform for Sprint 2.  
-The system is described using UML diagrams aligned with the **4+1 architectural view model**.
+The system is described using UML diagrams across different architectural views.
 
 ---
 
@@ -13,13 +13,13 @@ StokGeld is a web-based stokvel management system built using a client-server ar
 - Backend: Express.js  
 - Database: Supabase (PostgreSQL)  
 
-The system is designed to support role-based interaction and scalable group management.
+The system supports role-based interaction and group management.
 
 ---
 
 ## 🧱 1. Logical View (Class Diagram)
 
-The logical view represents the structure of the system and key entities.
+The logical view describes the structure of the system in terms of key entities and their relationships.
 
 ### Main Entities:
 - User  
@@ -38,7 +38,7 @@ The logical view represents the structure of the system and key entities.
 
 ## ⚙️ 2. Development View (Component Diagram)
 
-This view shows how the system is structured in terms of components and modules.
+The development view shows how the system is structured in terms of components.
 
 ### Components:
 - React Frontend  
@@ -55,7 +55,7 @@ This view shows how the system is structured in terms of components and modules.
 
 ## 🔄 3. Process View (Sequence Diagram)
 
-This view describes how components interact during execution.
+The process view describes how different parts of the system interact during execution.
 
 ### Example: Creating a Stokvel
 
@@ -74,7 +74,7 @@ This view describes how components interact during execution.
 
 ## 🌐 4. Physical View (Deployment Diagram)
 
-This view describes how the system is deployed.
+The physical view shows how the system is deployed across different parts of the environment.
 
 ### Structure:
 - Browser (client)  
@@ -89,9 +89,9 @@ This view describes how the system is deployed.
 
 ---
 
-## 👤 5. Scenarios (Use Case Diagram)
+## 👤 5. Scenario View (Use Case Diagram)
 
-This view represents key user interactions with the system.
+The scenario view represents the interactions between users and the system.
 
 ### Main Use Cases:
 - Create stokvel  
@@ -111,14 +111,13 @@ This view represents key user interactions with the system.
 
 ## 🧠 Architectural Decisions
 
-- A **client-server architecture** was used to separate frontend and backend logic  
-- **React** enables reusable UI components and dynamic interaction  
-- **Express.js** provides structured API endpoints  
-- **Supabase** manages authentication and data storage securely  
+- A client-server architecture separates frontend and backend logic  
+- React is used for the user interface  
+- Express.js handles backend API requests  
+- Supabase is used for authentication and data storage  
 
 ---
 
 ## ✅ Summary
 
-The architecture of StokGeld is modular and scalable.  
-Using the 4+1 model ensures that both the structure and behaviour of the system are clearly represented through multiple perspectives.
+The system is described using multiple views to show both its structure and behaviour.
