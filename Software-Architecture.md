@@ -31,8 +31,9 @@ The logical view represents the structure of the system and key entities.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8dd7f55-b7c4-4637-9568-44ac7c38d942" width="300"/>
+  <img src="https://github.com/user-attachments/assets/7c66ae8d-9517-41b7-9ac0-4669fd8ee547" width="300"/>
 </p>
+
 ---
 
 ## ⚙️ 2. Development View (Component Diagram)
@@ -47,7 +48,7 @@ This view shows how the system is structured in terms of components and modules.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7c66ae8d-9517-41b7-9ac0-4669fd8ee547" width="300"/>
+  <img src="https://github.com/user-attachments/assets/e8dd7f55-b7c4-4637-9568-44ac7c38d942" width="300"/>
 </p>
 
 ---
