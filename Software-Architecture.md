@@ -31,7 +31,7 @@ The logical view describes the structure of the system in terms of key entities 
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7c66ae8d-9517-41b7-9ac0-4669fd8ee547" width="300"/>
+  <img src="https://github.com/user-attachments/assets/a4ad636a-643d-48a1-8323-5001d3f2d86e" width="300"/>
 </p>
 
 ---
@@ -48,7 +48,7 @@ The development view shows how the system is structured in terms of components.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8dd7f55-b7c4-4637-9568-44ac7c38d942" width="300"/>
+  <img src="https://github.com/user-attachments/assets/0e167b00-3508-4581-bd93-1eae8fd697fa" width="300"/>
 </p>
 
 ---
@@ -67,7 +67,7 @@ The process view describes how different parts of the system interact during exe
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/81424a22-c59c-4c3b-a9cd-663675988538" width="700"/>
+  <img src="https://github.com/user-attachments/assets/8c287bac-4b84-421d-a2b2-5ae372ca3711" width="500"/>
 </p>
 
 ---
@@ -84,7 +84,7 @@ The physical view shows how the system is deployed across different parts of the
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0c1496da-f105-4211-b867-49e1bdf2bf88" width="300"/>
+  <img src="https://github.com/user-attachments/assets/ebfa5934-55be-477a-b313-b261764d6451" width="300"/>
 </p>
 
 ---
@@ -104,7 +104,25 @@ The scenario view represents the interactions between users and the system.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7761a771-a454-4a71-b614-62a6e38fc33f" width="300"/>
+  <img src="https://github.com/user-attachments/assets/23010791-4835-465f-acb8-b93c9dfe7c81" width="300"/>
+</p>
+
+---
+
+## 🔄 Additional Behaviour Diagrams
+
+### State Diagram
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/76976cab-1beb-4fd5-88e0-0fd8ed255c29" width="300"/>
+</p>
+
+---
+
+### Activity Diagram
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6a91eb21-1ce7-4c87-bae3-796279e6a537" width="300"/>
 </p>
 
 ---
