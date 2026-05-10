@@ -24,12 +24,15 @@ Because we are a collaborative development team, we share these core responsibil
 1. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout **Sprint 1**.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8e116ae-265b-4ddf-abaa-c0e3ff0d3175" width="400" alt="Discord Daily Scrum Chat"/>
-  <img src="https://github.com/user-attachments/assets/0cc5284d-3347-4ed8-b78f-cdce08302c4f" width="400" alt="Discord Daily Scrum Chat"/>
-  <img src="https://cdn.discordapp.com/attachments/1485377831398543562/1492965501490692187/Screenshot_2026-04-07_210645.png?ex=69dde8b9&is=69dc9739&hm=b73b54563e187565e39a8f4b4db8bd874bb7d149ad62ec22b85cbbb493b23251&" width="400" alt="Discord Daily Scrum Chat"/>
-  <img src="https://cdn.discordapp.com/attachments/1485377831398543562/1492965500395982848/Screenshot_2026-04-05_163539.png?ex=69dde8b9&is=69dc9739&hm=73b592e7fc5b5dfc009b78744911b334ace5c4068c9dcd2e555261373769d66e&" width="400" alt="Discord Daily Scrum Chat"/>
-  <img src="https://cdn.discordapp.com/attachments/1485377831398543562/1492965502153130205/Screenshot_2026-04-12_210849.png?ex=69dde8b9&is=69dc9739&hm=c423e7f609acbddea702b7fba514ecfe23dc84d29defb84572bf33ce641a2d11&" width="400" alt="Discord Daily Scrum Chat"/>
+  <img src="https://github.com/user-attachments/assets/5c971e04-51bf-4b93-916c-ed9d34912663" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/31edd555-7bce-4dc5-a130-93a51149e542" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/a3e88768-936e-4751-9901-1fbcad2771ba" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/6de5834c-3a17-49c0-9ac6-1c18ca874ba8" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/c79465b3-f2a1-4cf8-966b-978f85f171d7" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/035626ca-9864-42bc-a5b7-2c5664569f84" width="400" alt="Sprint Evidence"/>
+  <img src="https://github.com/user-attachments/assets/cc564c48-5c29-498b-92aa-f3773db7331a" width="400" alt="Sprint Evidence"/>
 </p>
+
 
 2. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout **Sprint 2**.
 3. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout **Sprint 3**.
