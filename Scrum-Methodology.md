@@ -3,7 +3,6 @@
 Our team follows the Agile Scrum framework to ensure continuous progress, adapt to changes quickly, and maintain clear communication throughout the development of StokGeld.
 
 ## 📅 Sprint Structure
-* **Sprint Length:** 2 Weeks.
 * **Task Tracking:** We use GitHub Projects to manage our Product Backlog and move tasks across our Kanban board (`To Do` ➡️ `In Progress` ➡️ `Review` ➡️ `Done`).
 
 ## 👥 Scrum Roles
