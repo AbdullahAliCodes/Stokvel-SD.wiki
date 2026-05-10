@@ -5,7 +5,6 @@
 - [Sprint 2 Documentation](Sprint-2-Documentation)
 - [Sprint 3 Documentation](Sprint-3-Documentation)
 - [User Stories](User-Stories)
-- [Product Backlog](Product-Backlog)
 - [System Design](System-Design)
 - [Software Architecture](Software-Architecture)
 - [Testing](Testing)
