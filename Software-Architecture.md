@@ -47,12 +47,15 @@ The development view shows how the system is structured in terms of components.
 
 ### Diagram:
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/0e167b00-3508-4581-bd93-1eae8fd697fa" width="300"/> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2497e448-e8e2-4d06-b867-9183592cc870" width="300"/>
+</p>
 ---
 
 ## 🔄 3. Process View (Sequence Diagram)
 
 The process view describes how different parts of the system interact during execution.
+
 
 ### Example: Creating a Stokvel
 
