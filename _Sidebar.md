@@ -16,5 +16,4 @@
 - [Tech Stack](Tech-Stack)
 - [Git Workflow](Git-Workflow)
 - [Scrum Methodology](Scrum-Methodology)
-- [Test-Driven Development](Test-Driven-Development)
 ```
