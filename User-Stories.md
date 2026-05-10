@@ -94,8 +94,6 @@ This sprint also introduces the mid-sprint requirement change involving treasure
 
 - As a Treasurer, I want to manually log and confirm payments so that member contributions are accurately tracked.
 
-- As a Treasurer, I want to approve or reject member contribution payments so that invalid or incomplete payments are not recorded in the system.
-
 - As a Treasurer, I want to flag missed contributions so that the group has a clear record of outstanding payments.
 
 - As a Treasurer, I want to manage the payout schedule so that I can update the order when members swap turns or new members join.
