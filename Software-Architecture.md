@@ -48,7 +48,7 @@ The development view shows how the system is structured in terms of components.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0e167b00-3508-4581-bd93-1eae8fd697fa" width="300"/>
+  <img src="https://github.com/user-attachments/assets/b141bcb4-ffde-4ab5-8f3d-e54c02c74114" width="300"/>
 </p>
 
 ---
