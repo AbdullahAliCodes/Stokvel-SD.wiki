@@ -24,23 +24,23 @@ Because we are a collaborative development team, we share these core responsibil
 The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout Sprint 3.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3baf440a-2815-45e1-9ae0-47f84b729bab" width="300"/>
+  <img src="https://github.com/user-attachments/assets/3baf440a-2815-45e1-9ae0-47f84b729bab" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9b0caba4-5550-4f5c-9221-ef7a5e19c1fc" width="300"/>
+  <img src="https://github.com/user-attachments/assets/9b0caba4-5550-4f5c-9221-ef7a5e19c1fc" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7f6a38f0-a129-4c17-bf68-7cd12208b45d" width="300"/>
+  <img src="https://github.com/user-attachments/assets/7f6a38f0-a129-4c17-bf68-7cd12208b45d" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b26ef4b0-f53d-4971-beb5-15c47af67d90" width="300"/>
+  <img src="https://github.com/user-attachments/assets/b26ef4b0-f53d-4971-beb5-15c47af67d90" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b7a7adbe-a95a-4b61-b8ce-ad8533339ed4" width="300"/>
+  <img src="https://github.com/user-attachments/assets/b7a7adbe-a95a-4b61-b8ce-ad8533339ed4" width="600"/>
 </p>
 
 
