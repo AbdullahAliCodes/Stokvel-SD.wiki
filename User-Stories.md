@@ -104,22 +104,6 @@ This sprint also introduces the mid-sprint requirement change involving treasure
 
 ---
 
-## 🔄 Mid-Sprint Requirement Change
-
-During Sprint 3, the following additional requirement was introduced:
-
-- As a Treasurer, I want to approve or reject member contribution payments so that invalid or incomplete payments are not recorded in the system.
-
-This requirement required modifications to:
-- Existing contribution workflows
-- Database structures
-- Backend API logic
-- Frontend payment management interfaces
-
-The feature was integrated into the Sprint 3 backlog and reflected throughout the updated UML architecture diagrams.
-
----
-
 ## 🔗 Note
 
 User Acceptance Tests (UATs) for all user stories are available in the [Testing](Testing) page.
