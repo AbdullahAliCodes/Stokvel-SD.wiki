@@ -7,7 +7,6 @@
 - [User Stories](User-Stories)
 - [System Design](System-Design)
 - [Software Architecture](Software-Architecture)
-- [Individual Retrospectives](Individual-Retrospectives)
 
 ---
 
