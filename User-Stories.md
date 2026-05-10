@@ -1,4 +1,3 @@
-```markdown
 ## 📌 User Stories (Sprint 1)
 
 User stories describe the core interactions between users and the system. They define what each type of user expects to achieve when using the platform.
