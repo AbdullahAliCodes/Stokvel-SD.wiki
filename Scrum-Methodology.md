@@ -21,7 +21,9 @@ Because we are a collaborative development team, we share these core responsibil
 3. **Sprint Review & Retrospective:** At the end of the sprint, we review our merged Pull Requests, update our Individual Retrospectives wiki page, and discuss what we can improve for the next sprint.
 
 # 📸 Meeting Proof 
-The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout Sprint 3.
+1. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout Sprint 1.
+2. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout Sprint 2.
+3. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout Sprint 3.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3baf440a-2815-45e1-9ae0-47f84b729bab" width="600"/>
