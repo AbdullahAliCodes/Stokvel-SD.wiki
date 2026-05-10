@@ -119,9 +119,8 @@ The scenario view represents the interactions between users and the system.
 ### Activity Diagram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6a91eb21-1ce7-4c87-bae3-796279e6a537" width="300"/>
+  <img src="https://github.com/user-attachments/assets/0fe3b1ad-91df-4452-b24b-7ae16ca07552" width="300"/>
 </p>
-
 ---
 
 ## 🧠 Architectural Decisions
