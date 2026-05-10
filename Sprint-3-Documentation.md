@@ -1,4 +1,3 @@
-```markdown
 # 🚀 Sprint 3 Documentation
 
 ---
@@ -238,4 +237,3 @@ Sprint 3 significantly expanded the financial management capabilities of the Sto
 The sprint also strengthened the project’s architectural documentation, testing practices, and CI/CD workflows while demonstrating the team’s ability to adapt to changing requirements during development.
 
 These improvements provide a stronger foundation for future scalability, reliability, and maintainability of the platform.
-```
