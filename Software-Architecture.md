@@ -87,8 +87,9 @@ The physical view shows how the system is deployed across different parts of the
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2305eb2f-af08-44af-ae26-95f6d977e41a" width="500"/>
+  <img src="https://github.com/user-attachments/assets/36a96f7e-70b8-4a5b-af87-4f9b505249b9" width="500"/>
 </p>
+
 
 
 ---
