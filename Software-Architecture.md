@@ -120,6 +120,11 @@ The scenario view represents the interactions between users and the system.
   <img src="https://github.com/user-attachments/assets/b141bcb4-ffde-4ab5-8f3d-e54c02c74114" width="300"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0e08b828-4cdb-4754-a6f9-b1986ad5adfc" width="400"/>
+</p>
+
+
 ---
 
 ## 🧠 Architectural Decisions
