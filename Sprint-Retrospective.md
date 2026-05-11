@@ -29,6 +29,9 @@ To minimize integration friction and reduce the overhead of constant synchronous
 
 ## Sprint 2 Retrospective
 
+<img width="1584" height="993" alt="image" src="https://github.com/user-attachments/assets/6e5e40dd-8171-4271-99ab-79083073ea2a" />
+
+
 ### Process Shift
 * **Backlog Contribution:** Transition the backlog management process to require each developer to independently draft and add their own assigned user stories to the board.
 
