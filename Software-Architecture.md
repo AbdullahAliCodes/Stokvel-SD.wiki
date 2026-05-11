@@ -49,10 +49,6 @@ The development view shows how the system is structured in terms of components.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2497e448-e8e2-4d06-b867-9183592cc870" width="300"/>
-</p>
-
-<p align="center">
   <img src="https://github.com/user-attachments/assets/e4183679-1e67-4b0e-9a96-756fc66c4939" width="400"/>
 </p>
 
@@ -91,10 +87,6 @@ The physical view shows how the system is deployed across different parts of the
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ebfa5934-55be-477a-b313-b261764d6451" width="300"/>
-</p>
-
-<p align="center">
   <img src="https://github.com/user-attachments/assets/7029681e-36b7-44fe-ab6e-ec9b940ae39d" width="400"/>
 </p>
 
@@ -115,10 +107,6 @@ The scenario view represents the interactions between users and the system.
 - Record minutes  
 
 ### Diagram:
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b141bcb4-ffde-4ab5-8f3d-e54c02c74114" width="300"/>
-</p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0e08b828-4cdb-4754-a6f9-b1986ad5adfc" width="400"/>
