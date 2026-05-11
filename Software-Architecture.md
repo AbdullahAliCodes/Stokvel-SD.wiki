@@ -122,23 +122,6 @@ The scenario view represents the interactions between users and the system.
 
 ---
 
-## 🔄 Additional Behaviour Diagrams
-
-### State Diagram
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/76976cab-1beb-4fd5-88e0-0fd8ed255c29" width="300"/>
-</p>
-
----
-
-### Activity Diagram
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0fe3b1ad-91df-4452-b24b-7ae16ca07552" width="300"/>
-</p>
----
-
 ## 🧠 Architectural Decisions
 
 - A client-server architecture separates frontend and backend logic  
