@@ -47,12 +47,6 @@ The following features were implemented:
 
 ---
 
-## 🔄 Mid-Sprint Requirement Change
-
-During Sprint 3, the team received a new requirement that required modifications to the existing contribution workflow.
-
-### New Requirement
-
 Treasurers must be able to approve or reject member contribution payments before they are officially recorded in the system.
 
 ---
