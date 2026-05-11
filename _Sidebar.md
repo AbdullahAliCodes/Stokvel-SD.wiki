@@ -7,6 +7,7 @@
 - [User Stories](User-Stories)
 - [System Design](System-Design)
 - [Software Architecture](Software-Architecture)
+- [Sprint Retrospective](Sprint-Retrospective)
 
 ---
 
