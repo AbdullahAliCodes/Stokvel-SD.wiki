@@ -4,7 +4,7 @@
 
 ## Sprint 1 Retrospective
 
-<img alt="image" src="https://github.com/user-attachments/assets/71b8f97a-550a-4126-87c0-5bb7d04110a8" />
+<img alt="image" src="https://github.com/user-attachments/assets/67521cf8-64cb-4b3b-84ce-f584ad57b1b0" />
 
 ### Executive Summary & Client Feedback
 The overall client sentiment during Sprint 1 was highly positive and accommodating. The client expressed satisfaction with the current development velocity and the overall trajectory of the platform. Notably, the client requested the exploration and inclusion of an AI-powered feature in upcoming iterations to enhance the platform's value proposition.
