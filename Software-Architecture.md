@@ -51,6 +51,12 @@ The development view shows how the system is structured in terms of components.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2497e448-e8e2-4d06-b867-9183592cc870" width="300"/>
 </p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e4183679-1e67-4b0e-9a96-756fc66c4939" width="400"/>
+</p>
+
+
 ---
 
 ## 🔄 3. Process View (Sequence Diagram)
