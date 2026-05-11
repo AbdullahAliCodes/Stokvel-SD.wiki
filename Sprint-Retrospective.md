@@ -1,4 +1,4 @@
-# Formal Sprint Retrospective Report: Sprints 1 & 2
+# Sprint Retrospective Reports
 
 ---
 
@@ -50,3 +50,9 @@ To minimize integration friction and reduce the overhead of constant synchronous
 * **Superuser Administration:** Repair broken workflows within the Superuser Admin dashboard view (Assigned to **Abdullah**).
 * **Static Hosting Routing (Vercel 404s):** Fix the static server routing configuration to ensure deep links and browser refreshes resolve correctly on Vercel without throwing 404 errors (Assigned to **Abdullah**).
 * **Meeting Management UI:** Fix the unresponsive "Edit Meeting" button located inside the expanded meeting details panel.
+
+---
+
+## Sprint 3 Retrospective
+
+---
