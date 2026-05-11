@@ -94,6 +94,12 @@ The physical view shows how the system is deployed across different parts of the
   <img src="https://github.com/user-attachments/assets/ebfa5934-55be-477a-b313-b261764d6451" width="300"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7029681e-36b7-44fe-ab6e-ec9b940ae39d" width="400"/>
+</p>
+
+
+
 ---
 
 ## 👤 5. Scenario View (Use Case Diagram)
