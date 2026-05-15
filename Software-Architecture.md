@@ -108,14 +108,52 @@ The scenario view represents the interactions between users and the system.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0e08b828-4cdb-4754-a6f9-b1986ad5adfc" width="400"/>
-</p>
-
-<p align="center">
   <img src="https://github.com/user-attachments/assets/1089bdb0-b2ac-49f2-9880-8ba617800336" width="400"/>
 </p>
 
 ---
+
+---
+
+## 🔁 6. Process View (Activity Diagram)
+
+The activity diagram shows the flow of actions within the system when a user performs a task.
+
+### Example: Scheduling a Meeting
+
+1. Admin opens meeting page  
+2. Admin enters meeting details  
+3. System validates the information  
+4. Meeting is stored in the database  
+5. Members can view the scheduled meeting  
+
+### Diagram:
+
+<p align="center">
+  <img src="PASTE_ACTIVITY_DIAGRAM_LINK_HERE" width="400"/>
+</p>
+
+---
+
+## 🔐 7. Logical / Behavioural View (State Diagram)
+
+The state diagram shows how an object changes state during the system process.
+
+### Example: Meeting State
+
+A meeting can move through different states depending on user actions.
+
+### States:
+- Created  
+- Scheduled  
+- Agenda Added  
+- Completed  
+- Minutes Recorded  
+
+### Diagram:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0a89aeff-5c97-48b1-980c-95e03c86eb16" width="700"/>
+</p>
 
 ## 🧠 Architectural Decisions
 
