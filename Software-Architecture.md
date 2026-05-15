@@ -111,6 +111,9 @@ The scenario view represents the interactions between users and the system.
   <img src="https://github.com/user-attachments/assets/0e08b828-4cdb-4754-a6f9-b1986ad5adfc" width="400"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1089bdb0-b2ac-49f2-9880-8ba617800336" width="400"/>
+</p>
 
 ---
 
