@@ -67,9 +67,8 @@ The process view describes how different parts of the system interact during exe
 4. Database stores data  
 
 ### Diagram:
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0a89aeff-5c97-48b1-980c-95e03c86eb16" width="700"/>
+  <img src="https://github.com/user-attachments/assets/86855098-d4f0-420e-badb-bccf1aa35946" width="500"/>
 </p>
 
 ---
