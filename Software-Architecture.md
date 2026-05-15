@@ -69,7 +69,7 @@ The process view describes how different parts of the system interact during exe
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a886da19-efe1-4ecd-98b4-c1e23db0527b" width="400"/>
+  <img src="https://github.com/user-attachments/assets/0a89aeff-5c97-48b1-980c-95e03c86eb16" width="700"/>
 </p>
 
 ---
