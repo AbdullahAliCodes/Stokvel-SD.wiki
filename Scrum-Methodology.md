@@ -56,6 +56,16 @@ Because we are a collaborative development team, we share these core responsibil
   <img src="https://github.com/user-attachments/assets/b7a7adbe-a95a-4b61-b8ce-ad8533339ed4" width="600"/>
 </p>
 
+4. The following screenshots provide evidence of Scrum meetings and collaboration conducted throughout **Sprint 4**.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a70bfd77-fe0b-4a55-b8f6-a3b2c0b287da" width="600"/>
+  <img src="https://github.com/user-attachments/assets/ebbd677f-8dc3-4691-9114-5fdd9f3ff71e" width="600"/>
+  <img src="https://github.com/user-attachments/assets/d36cb954-34b2-4ac6-81d8-19ab8b456ba0" width="600"/>
+  <img src="https://github.com/user-attachments/assets/283f3bc7-d370-41e0-ac25-cea9890f3b07" width="600"/>
+  <img src="https://github.com/user-attachments/assets/40245cba-b41b-47e8-b8a1-cab13dfaf7cd" width="600"/>
+</p>
+
 
 
 
