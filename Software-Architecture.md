@@ -30,8 +30,9 @@ The logical view describes the structure of the system in terms of key entities 
 
 ### Diagram:
 
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/24355340-0191-4f78-afe3-43541f830215" width="400"/>
+  <img src="https://github.com/user-attachments/assets/32e65d9b-bb00-45f4-8004-b7fea06022a2" width="800"/>
 </p>
 
 
