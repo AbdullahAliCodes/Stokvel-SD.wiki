@@ -1,4 +1,3 @@
-```markdown
 # 🚀 Sprint 4 Documentation
 
 ---
