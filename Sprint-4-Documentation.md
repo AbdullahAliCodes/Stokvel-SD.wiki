@@ -103,18 +103,6 @@ This improves accessibility and allows members to maintain external financial re
 
 ---
 
-## 🔗 Linked Documentation
-
-More detailed documentation can be found in the following pages:
-
-- [User Stories](User-Stories)
-- [Product Backlog](Product-Backlog)
-- [System Design](System-Design)
-- [Software Architecture](Software-Architecture)
-- [Testing](Testing)
-
----
-
 ## 🏗️ Software Architecture Overview
 
 Sprint 4 continued refining the system architecture using the **4+1 architectural model**.
