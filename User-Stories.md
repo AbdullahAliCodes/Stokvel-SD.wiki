@@ -116,8 +116,6 @@ This sprint introduces secure online contributions, payment approval workflows, 
 
 Overall, Sprint 3 transitions the platform toward a more complete and realistic stokvel management system by improving financial accountability, payment validation, and operational transparency.
 ```
-
-```markdown
 ---
 
 ## 📌 User Stories (Sprint 4)
