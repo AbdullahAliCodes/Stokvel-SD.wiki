@@ -130,3 +130,10 @@ Sprint 4 extends the platform by introducing advanced financial reporting, South
 - As a Member, I want to view contribution compliance reports over time so that I can monitor contribution consistency and outstanding payments. 
 - As a Member, I want to view payout history and upcoming payout projections so that I can track my expected returns and previous payouts. 
 - As a Member, I want to generate custom report views so that I can analyse financial data based on my own preferences and filters. - As a Member, I want to export reports as CSV or PDF files so that I can store, share, or analyse my financial information externally.
+
+--- 
+
+### 🤖 Optional Machine Learning Feature 
+- As a Member, I want to view my financial health score so that I can better understand my contribution behaviour and engagement within the stokvel. 
+
+---
