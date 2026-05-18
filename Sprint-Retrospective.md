@@ -33,7 +33,6 @@ To minimize integration friction and reduce the overhead of constant synchronous
 
 <img alt="image" src="https://github.com/user-attachments/assets/6e5e40dd-8171-4271-99ab-79083073ea2a" />
 
-
 ### Process Shift
 * **Backlog Contribution:** Transition the backlog management process to require each developer to independently draft and add their own assigned user stories to the board.
 
@@ -55,4 +54,21 @@ To minimize integration friction and reduce the overhead of constant synchronous
 
 ## Sprint 3 Retrospective
 
----
+<img alt="image" src="https://github.com/user-attachments/assets/67521cf8-64cb-4b3b-84ce-f584ad57b1b0" />
+
+### Executive Summary & Client Feedback
+The overall client sentiment during Sprint 3 was highly encouraging, with specific praise directed at our polished, high-fidelity UI and smooth user experience. The client noted that the visual aesthetic feels cohesive and intuitive. To build on this momentum, the primary recommendations for the next iteration are to expand navigation capabilities and introduce automated financial logic to deepen platform utility.
+
+### Process & Board Management
+To optimize layout organization and prevent visual overload, the following operational adjustments are required:
+* **Dashboard De-cluttering:** Audit the main user dashboard layout to reduce cognitive overload, offloading non-critical telemetry into nested views or dedicated tabs.
+* **Component Demarcation:** Ensure all newly proposed interface layouts undergo peer review before development to maintain our high UI standard without adding visual noise.
+
+### Planning & Roadmap Strategy
+To structuralize upcoming visual expansions and computation elements, the team will align on these roadmap milestones:
+* **Tabbed Interface Expansion:** Design a more comprehensive navigation architecture by adding targeted tabs to isolate distinct workflows (e.g., separating active contributions from historical ledgers).
+* **Financial Calculations Roadmap:** Map out the technical requirements for integrating automated interest and growth tracking formulas for Stokvel tiers.
+
+### Technical Action Items
+* **Interest Calculation Engine:** Implement core business logic to dynamically calculate and display accumulated interest on pool contributions based on historical duration.
+* **Layout Decoupling:** Refactor overcrowded dashboard widgets into modular, lazy-loaded components that inhabit the newly introduced tab sub-views.
