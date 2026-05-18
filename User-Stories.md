@@ -161,5 +161,4 @@ The user stories in Sprint 4 focus on transforming the StokGeld platform into a 
 This sprint introduces South African financial data integration, financial reporting dashboards, export capabilities, and analytical insights that improve transparency, accessibility, and user decision-making.
 
 Additionally, Sprint 4 places strong emphasis on system polish, usability, testing quality, and production-readiness, helping transition the platform from a functional prototype into a more scalable and professional application.
-```
 
