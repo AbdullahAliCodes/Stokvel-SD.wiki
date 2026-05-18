@@ -50,10 +50,6 @@ The development view shows how the system is structured in terms of components.
 ### Diagram:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f24143ec-c640-41f2-aae5-02995a92e585" width="500"/>
-</p>
-
-<p align="center">
   <img src="https://github.com/user-attachments/assets/1d523003-1ba4-4a76-b010-610fbf6e4af2" width="700"/>
 </p>
 
