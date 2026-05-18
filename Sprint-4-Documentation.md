@@ -10,7 +10,7 @@ This sprint focused heavily on improving user insights, reporting flexibility, t
 
 ---
 
-## 🧠 System Overview (Updated)
+## 🧠 System Overview 
 
 StokGeld is a web-based stokvel management platform that allows users to create, manage, and participate in savings groups.
 
