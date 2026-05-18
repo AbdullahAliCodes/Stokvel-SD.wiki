@@ -116,4 +116,6 @@ This sprint introduces secure online contributions, payment approval workflows, 
 
 Overall, Sprint 3 transitions the platform toward a more complete and realistic stokvel management system by improving financial accountability, payment validation, and operational transparency.
 
+--- 
 
+## 📌 User Stories (Sprint 4) Sprint 4 extends the platform by introducing advanced financial reporting, South African financial data integration, report export functionality, and improved analytical insights for members. This sprint focuses on transforming the platform into a more complete and production-ready financial management system. ---
