@@ -136,10 +136,6 @@ Sprint 4 extends the platform by introducing advanced financial reporting, South
 ### 🤖 Optional Machine Learning Feature 
 - As a Member, I want to view my financial health score so that I can better understand my contribution behaviour and engagement within the stokvel. 
 
----
-
-## 🔗 Note User Acceptance Tests (UATs) for all user stories are available in the [Testing](Testing) page. 
-
 --- 
 
 ## 🧠 Summary (Sprint 4) 
