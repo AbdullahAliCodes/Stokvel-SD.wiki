@@ -4,6 +4,7 @@
 - [Sprint 1 Documentation](Sprint-1-Documentation)
 - [Sprint 2 Documentation](Sprint-2-Documentation)
 - [Sprint 3 Documentation](Sprint-3-Documentation)
+- [Sprint 4 Documentation](Sprint-4-Documentation)
 - [User Stories](User-Stories)
 - [System Design](System-Design)
 - [Software Architecture](Software-Architecture)
