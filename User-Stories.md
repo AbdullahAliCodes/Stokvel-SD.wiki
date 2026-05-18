@@ -137,3 +137,10 @@ Sprint 4 extends the platform by introducing advanced financial reporting, South
 - As a Member, I want to view my financial health score so that I can better understand my contribution behaviour and engagement within the stokvel. 
 
 ---
+
+## 🔗 Note User Acceptance Tests (UATs) for all user stories are available in the [Testing](Testing) page. 
+
+--- 
+
+## 🧠 Summary (Sprint 4) 
+The user stories in Sprint 4 focus on transforming the StokGeld platform into a more complete and realistic financial management system through advanced reporting and data integration functionality. This sprint introduces South African financial data integration, financial reporting dashboards, export capabilities, and analytical insights that improve transparency, accessibility, and user decision-making. Additionally, Sprint 4 places strong emphasis on system polish, usability, testing quality, and production-readiness, helping transition the platform from a functional prototype into a more scalable and professional application.
