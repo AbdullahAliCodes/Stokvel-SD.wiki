@@ -115,8 +115,5 @@ The user stories in Sprint 3 focus on strengthening the financial management cap
 This sprint introduces secure online contributions, payment approval workflows, contribution tracking, payout management, and notification functionality. The system was also adapted to support a new mid-sprint requirement involving treasurer approval of contributions before payments are officially recorded.
 
 Overall, Sprint 3 transitions the platform toward a more complete and realistic stokvel management system by improving financial accountability, payment validation, and operational transparency.
-```
----
 
-## 📌 User Stories (Sprint 4)
 
