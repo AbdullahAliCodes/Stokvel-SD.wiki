@@ -118,4 +118,15 @@ Overall, Sprint 3 transitions the platform toward a more complete and realistic 
 
 --- 
 
-## 📌 User Stories (Sprint 4) Sprint 4 extends the platform by introducing advanced financial reporting, South African financial data integration, report export functionality, and improved analytical insights for members. This sprint focuses on transforming the platform into a more complete and production-ready financial management system. ---
+## 📌 User Stories (Sprint 4) 
+
+Sprint 4 extends the platform by introducing advanced financial reporting, South African financial data integration, report export functionality, and improved analytical insights for members. This sprint focuses on transforming the platform into a more complete and production-ready financial management system. 
+
+---
+
+### 👥 Member 
+- As a Member, I want to view the current South African prime lending rate so that I can stay informed about important financial indicators. 
+- As a Member, I want to view the current South African repo rate so that I can better understand the economic environment affecting savings and borrowing. 
+- As a Member, I want to view contribution compliance reports over time so that I can monitor contribution consistency and outstanding payments. 
+- As a Member, I want to view payout history and upcoming payout projections so that I can track my expected returns and previous payouts. 
+- As a Member, I want to generate custom report views so that I can analyse financial data based on my own preferences and filters. - As a Member, I want to export reports as CSV or PDF files so that I can store, share, or analyse my financial information externally.
