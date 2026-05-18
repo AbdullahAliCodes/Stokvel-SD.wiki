@@ -53,6 +53,11 @@ The development view shows how the system is structured in terms of components.
   <img src="https://github.com/user-attachments/assets/f24143ec-c640-41f2-aae5-02995a92e585" width="500"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d523003-1ba4-4a76-b010-610fbf6e4af2" width="700"/>
+</p>
+
+
 ---
 
 ## 🔄 3. Process View (Sequence Diagram)
@@ -130,7 +135,7 @@ The activity diagram shows the flow of actions within the system when a user per
 ### Diagram:
 
 <p align="center">
-  <img src="PASTE_ACTIVITY_DIAGRAM_LINK_HERE" width="400"/>
+  <img src="https://github.com/user-attachments/assets/6ef2ca2a-90f6-495e-af41-38723c97c056" width="500"/>
 </p>
 
 ---
