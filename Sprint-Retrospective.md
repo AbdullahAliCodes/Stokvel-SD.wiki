@@ -7,7 +7,8 @@
 <img alt="image" src="https://github.com/user-attachments/assets/67521cf8-64cb-4b3b-84ce-f584ad57b1b0" />
 
 ### What went well:
-· Sprint 1 successfully established the foundation of the Stokvel-SD platform by clarifying the client’s needs, understanding the stokvel problem space, and identifying the key user roles: Member, Treasurer, and Admin.
+* Sprint 1 successfully established the foundation of the Stokvel-SD platform by clarifying the client’s needs, understanding the stokvel problem space, and identifying the key user roles: Member, Treasurer, and Admin.
+
 · The client response was positive and accommodating. They were satisfied with the team’s initial development pace and overall platform direction.
 · The team created initial user stories from the client’s requirements, including group management, member onboarding, contributions, payout scheduling, meetings, and financial visibility.
 · The team began setting up the Scrum workflow through GitHub, the project board, user stories, task allocation, and early acceptance criteria.
