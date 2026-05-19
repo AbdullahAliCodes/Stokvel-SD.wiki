@@ -22,6 +22,10 @@
 # Meetings Screen
 <img width="1533" alt="screen" src="https://github.com/user-attachments/assets/4f55d1fc-5aa8-4100-a69a-452fc5fe5c44" />
 
+# Browse Public Stokvels Screen
+<img width="1191" alt="screen" src="https://github.com/user-attachments/assets/0bbbe511-ee24-43bb-8d29-821f61fb3014" />
+
+
 
 
 
