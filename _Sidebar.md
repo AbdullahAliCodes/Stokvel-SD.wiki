@@ -10,7 +10,7 @@
 - [Software Architecture](Software-Architecture)
 - [Sprint Retrospective](Sprint-Retrospective)
 - [Product Backlog](Product-Backlog)
-- [Architectural Diagram](Architectural Diagram)
+- [Architectural Diagram](Architectural-Diagram)
 ---
 
 ## 🛠️ Development & Methodology
