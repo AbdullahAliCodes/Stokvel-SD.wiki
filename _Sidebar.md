@@ -1,6 +1,16 @@
+- [Home](Home)
+
+## 📚 Scrum Methodology
+- [Product Backlog](Product-Backlog)
+- [Sprint Retrospective Reports](Sprint-Retrospective)
+- [Sprint Review Demonstrations](Sprint-Review-Demonstrations)
+
+## 🛠️ Additional Artefacts
+- [Project Plan](Project-Plan)
+- [Architectural Diagram](Architectural-Diagram)
+
 ## 📚 Documentation
 
-- [Home](Home)
 - [Sprint 1 Documentation](Sprint-1-Documentation)
 - [Sprint 2 Documentation](Sprint-2-Documentation)
 - [Sprint 3 Documentation](Sprint-3-Documentation)
@@ -8,11 +18,7 @@
 - [User Stories](User-Stories)
 - [System Design](System-Design)
 - [Software Architecture](Software-Architecture)
-- [Sprint Retrospective](Sprint-Retrospective)
-- [Product Backlog](Product-Backlog)
-- [Architectural Diagram](Architectural-Diagram)
-- [Sprint Review Demonstrations](Sprint-Review-Demonstrations)
-- [Project Plan](Project-Plan)
+
 ---
 
 ## 🛠️ Development & Methodology
