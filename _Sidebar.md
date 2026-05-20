@@ -9,6 +9,7 @@
 ## 🛠️ Additional Artefacts
 - [Project Plan](Project-Plan)
 - [Architectural Diagram](Architectural-Diagram)
+- [Design Diagrams](Design-Diagrams)
 
 ## 📚 Documentation
 
