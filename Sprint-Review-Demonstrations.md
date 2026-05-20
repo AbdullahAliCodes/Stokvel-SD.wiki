@@ -31,7 +31,7 @@ During the meeting, the team conducted a demonstration run of our software imple
 **Date:** 20/04/2026
 
 ### Opening
-The Stokvel team met at The MSL Building, at 14:15, with our client to demo our software solution based on sprint 2 requirements.
+The StokGeld team met at The MSL Building, at 14:15, with our client to demo our software solution based on sprint 2 requirements.
 
 ### Main Meeting Summary
 During this meeting, the team alongside our client went through the software solution based on the requirements, which were confirmed by our client to make sure the project was going on the right path. During the demonstration run, we showcased Admins creating new stokvel groups, defining contribution amounts, and setting up payout orders. We also demonstrated the meeting management system, allowing Treasurers to schedule sessions, post agendas, and record minutes. Various topics came up for discussion such as edge cases of users joining public stokvels and slight alterations that the client requested. The admin role was discussed along with some basic functionality of the role.
@@ -53,7 +53,7 @@ During this meeting, the team alongside our client went through the software sol
 **Date:** 11/05/2026
 
 ### Opening
-The Stokvel team met at MSL at 14:15 with our client to go through our software implementation for sprint 3.
+The StokGeld team met at MSL at 14:15 with our client to go through our software implementation for sprint 3.
 
 ### Main Meeting Summary
 During this meeting, the team completed a demo run of the software solution based on the requirements for sprint 3 with our client. We successfully demonstrated members making monthly online contributions and receiving meeting notifications. We also walked through the Treasurer features, specifically manually logging payments, flagging missed contributions, managing the payout schedule, and initiating disbursements. After the current implementation was fully assessed and critiqued, the client explained the final touches we needed to complete in order for the software solution to have full financial tracking functionality.
@@ -74,7 +74,7 @@ During this meeting, the team completed a demo run of the software solution base
 **Date:** 18/05/2026
 
 ### Opening
-The Stokvel team met at MSL at 14:15 with our client for the final project review. The purpose of this meeting was to demonstrate the completed software solution and secure final sign-off before submission.
+The StokGeld team met at MSL at 14:15 with our client for the final project review. The purpose of this meeting was to demonstrate the completed software solution and secure final sign-off before submission.
 
 ### Main Meeting Summary
 During this final meeting, the team conducted a complete end-to-end demonstration of the Stokvel application, highlighting the newly finished Sprint 4 features (reporting dashboard, CSV/PDF exports, live lending rates, and the ML health score). The client expressed high satisfaction with the final product and confirmed that all core project requirements have been successfully met. Because this was our final meeting, we spent the remaining time formatting the required academic documentation, and preparing the codebase repository for final grading and submission.
