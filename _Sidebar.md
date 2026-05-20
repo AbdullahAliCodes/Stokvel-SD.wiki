@@ -1,5 +1,5 @@
 ## 🏡 Home
-- [Home](Home)
+[Home](Home)
 
 ## 📚 Scrum Methodology
 - [Product Backlog](Product-Backlog)
