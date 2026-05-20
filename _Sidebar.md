@@ -11,7 +11,6 @@
 - [Sprint Retrospective](Sprint-Retrospective)
 - [Product Backlog](Product-Backlog)
 - [Architectural Diagram](Architectural-Diagram)
-- [Sprint Review Demonstrations]
 ---
 
 ## 🛠️ Development & Methodology
