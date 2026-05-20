@@ -56,24 +56,19 @@ Key components of the Scrum methodology and how it was integrated:
 * **Summary of planning:** We researched and implemented charting libraries (`recharts`) and PDF/CSV export tools. We strategized how to process complex compliance math purely on the frontend to avoid overloading the backend. We also integrated external data (SA prime lending rate) and the ML-powered health score logic.
 * **Achieved Outcomes:** The interactive analytics dashboard, robust data export functionalities, final ML/Rate integrations, and overall codebase cleanup were completed, bringing the app to its final state.
 
-### Project Timeline
+### Project Timeline Graph to Visualise the Sprints
 
 <img width="985" height="483" alt="Screenshot_20-5-2026_212348_gemini google com" src="https://github.com/user-attachments/assets/7e91e15d-6d09-4102-92fd-78a493d132f5" />
 
 ---
 
 ## Risk Management Strategy
-To ensure the successful delivery of the StokGeld application, the team implemented a proactive risk management strategy focused on identifying, mitigating, and resolving potential project threats:
+To ensure the smooth delivery of the StokGeld application, the team followed a standard risk management approach to handle potential project challenges:
 
-* **Technical & Integration Risks:** Relying on third-party APIs (like Paystack) presented a risk of data-flow breaks or integration failures. 
-  * *Mitigation:* We utilized API sandbox environments early in the development cycle, conducting isolated component testing before merging features into the main production branch. When DOM conflicts arose, they were isolated and patched without affecting the wider database.
-* **Data Integrity Risks:** Because this is a financial application, bad user inputs (e.g., incorrect formatting, leading zeros) could corrupt ledgers and reporting.
-  * *Mitigation:* We implemented strict frontend validation using regex constraints on all forms, ensuring data is sanitized before it ever reaches the database.
-* **Scope Creep:** The temptation to add unauthorized features could have derailed the strict sprint timelines.
-  * *Mitigation:* We strictly adhered to the approved Scrum backlog, ensuring that core user stories were fully implemented and tested before any "bonus" or out-of-scope features were considered.
-* **Schedule & Delivery Risks:** Unforeseen bugs or academic commitments threatened to delay sprint deliverables.
-  * *Mitigation:* The team utilized rigid time-boxed sprints and maintained constant communication. If a feature proved more complex than anticipated (such as the PDF exporter), resources were immediately reallocated during daily check-ins to ensure the sprint goal was still met.
-
+* **Technical Risks:** We minimized the risk of software bugs and integration failures by testing new code locally before merging it into the main project, and by relying on stable, industry-standard services (like Supabase and PayStack).
+* **Schedule Delays:** To prevent missing our final submission deadline, we broke the work into strict time-boxed sprints and maintained daily communication to quickly resolve any blockers.
+* **Scope Creep:** We prevented the project from expanding beyond its original timeframe by strictly following the agreed-upon user stories and prioritizing core features before looking at bonus additions.
+* **Data Security:** Because this is a financial tool, we protected user data by utilizing secure, built-in authentication pipelines and ensuring all user inputs were validated on the frontend before saving.
 ---
 
 ## Tools & Technologies
@@ -81,10 +76,10 @@ To ensure the successful delivery of the StokGeld application, the team implemen
 * **Backend & Database:** Supabase (PostgreSQL database, Auth, and Storage).
 * **Payment Gateway:** Paystack.
 * **Analytics & Reporting:** Recharts (Data Visualization), jsPDF & html-to-image (PDF generation).
-* **Project Management & Version Control:** [Insert your tracking tools, e.g., GitHub, Notion].
+* **Project Management & Version Control:** GitHub.
 
 ## Communication Plan
-* **Team Meetings:** [Insert your communication method, e.g., Regular meetings on Discord/WhatsApp].
-* **Task Tracking:** [Insert your board, e.g., GitHub Projects / Notion].
+* **Team Meetings:** Regular meetings on Discord.
+* **Task Tracking:** GitHub Projects.
 * **Version Control:** GitHub.
-* **Documentation:** GitHub Wiki and formatted Word documents.
+* **Documentation:** GitHub Wiki.
