@@ -6,6 +6,11 @@
 </p>
 
 ---
+## ⚙️ 2. Development View (Component Diagram)
+
+
+---
+
 
 ## 🔄 3. Process View (Sequence Diagram)
 
