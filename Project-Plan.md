@@ -2,7 +2,7 @@
 
 ## Project Overview
 * **Title:** StokGeld Application
-* **Team members:** [Insert Your Name], [Insert Other Team Members if applicable]
+* **Team members:** Abdullah Ali, Imaan Saloojee, Roko Vidjak, Muhammed Ebrahim Suleman, Taskeen Tayyob, Akshat Arunprasad
 * **Start date:** 30/03/2026
 * **End date:** 18/05/2026
 
@@ -56,7 +56,9 @@ Key components of the Scrum methodology and how it was integrated:
 * **Summary of planning:** We researched and implemented charting libraries (`recharts`) and PDF/CSV export tools. We strategized how to process complex compliance math purely on the frontend to avoid overloading the backend. We also integrated external data (SA prime lending rate) and the ML-powered health score logic.
 * **Achieved Outcomes:** The interactive analytics dashboard, robust data export functionalities, final ML/Rate integrations, and overall codebase cleanup were completed, bringing the app to its final state.
 
-![Project Gantt Chart]("<img width="985" height="483" alt="Screenshot_20-5-2026_212348_gemini google com" src="https://github.com/user-attachments/assets/7e91e15d-6d09-4102-92fd-78a493d132f5" />")`
+###Project Timeline
+
+"<img width="985" height="483" alt="Screenshot_20-5-2026_212348_gemini google com" src="https://github.com/user-attachments/assets/7e91e15d-6d09-4102-92fd-78a493d132f5" />"
 
 ---
 
