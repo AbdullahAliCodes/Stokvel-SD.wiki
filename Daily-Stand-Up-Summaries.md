@@ -1,4 +1,9 @@
+# Daily Stand Up Summaries
+
+This document includes the team's daily stand-up summaries with the available Scrum meeting evidence inserted after each relevant meeting.
+
 # Sprint 1: Summaries
+
 ## Sprint 1 Meeting 1
 
 ### Main Points:
@@ -6,6 +11,11 @@ The team discussed the initial requirements for the Stokvel-SD platform and conf
 
 ### Blockers:
 There was still some uncertainty around the full user flow for each role.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c971e04-51bf-4b93-916c-ed9d34912663" width="600" alt="Sprint 1 Meeting 1 Evidence"/>
+</p>
 
 ## Sprint 1 Meeting 2
 
@@ -15,6 +25,11 @@ The team created the initial Sprint 1 user stories from the client requirements.
 ### Blockers:
 Some user stories were too broad and needed to be refined.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/31edd555-7bce-4dc5-a130-93a51149e542" width="600" alt="Sprint 1 Meeting 2 Evidence"/>
+</p>
+
 ## Sprint 1 Meeting 3
 
 ### Main Points:
@@ -22,6 +37,11 @@ The team checked progress on GitHub setup and project board organisation. Task o
 
 ### Blockers:
 Some tasks were not clearly assigned by name, and some board swimlanes needed updating.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a3e88768-936e-4751-9901-1fbcad2771ba" width="600" alt="Sprint 1 Meeting 3 Evidence"/>
+</p>
 
 ## Sprint 1 Meeting 4
 
@@ -31,7 +51,20 @@ The team reviewed Sprint 1 progress against the sprint requirements. Completed u
 ### Blockers:
 Some documentation tasks still needed final ownership, and Sprint 2 user stories needed to be formally moved into the next board.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6de5834c-3a17-49c0-9ac6-1c18ca874ba8" width="600" alt="Sprint 1 Meeting 4 Evidence"/>
+</p>
+
+### Additional Sprint 1 Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c79465b3-f2a1-4cf8-966b-978f85f171d7" width="600" alt="Additional Sprint 1 Meeting Evidence"/>
+  <img src="https://github.com/user-attachments/assets/035626ca-9864-42bc-a5b7-2c5664569f84" width="600" alt="Additional Sprint 1 Meeting Evidence"/>
+  <img src="https://github.com/user-attachments/assets/cc564c48-5c29-498b-92aa-f3773db7331a" width="600" alt="Additional Sprint 1 Meeting Evidence"/>
+</p>
+
 # Sprint 2: Summaries
+
 ## Sprint 2 Meeting 1
 
 ### Main Points:
@@ -39,6 +72,11 @@ The team created and reviewed Sprint 2 user stories. Each developer was encourag
 
 ### Blockers:
 Some backlog items still needed clearer task breakdowns.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8d076d94-a27f-4599-ae9b-c3b016fe8a96" width="600" alt="Sprint 2 Meeting 1 Evidence"/>
+</p>
 
 ## Sprint 2 Meeting 2
 
@@ -48,6 +86,11 @@ The team discussed feature work around meeting date validation, specifically pre
 ### Blockers:
 The existing seed data was not detailed enough for proper end-to-end testing.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/20ccdff7-a7ef-491d-b285-3ee246495bc8" width="600" alt="Sprint 2 Meeting 2 Evidence"/>
+</p>
+
 ## Sprint 2 Meeting 3
 
 ### Main Points:
@@ -55,6 +98,11 @@ The team reviewed UI/UX and architecture issues, including sidebar persistence a
 
 ### Blockers:
 Navigation behaviour was not smooth enough, and some pages had no clear loading feedback.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/90c97a69-f81b-48e2-92e1-2d49dec7c638" width="600" alt="Sprint 2 Meeting 3 Evidence"/>
+</p>
 
 ## Sprint 2 Meeting 4
 
@@ -64,6 +112,11 @@ The team discussed bug fixes and technical debt. This included Superuser Admin d
 ### Blockers:
 Some admin workflows still needed debugging, and deployment routing still needed verification.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c1f0c5e4-5c11-431b-8fc1-a87a59443989" width="600" alt="Sprint 2 Meeting 4 Evidence"/>
+</p>
+
 ## Sprint 2 Meeting 5
 
 ### Main Points:
@@ -72,7 +125,19 @@ The team completed a final Sprint 2 check-in before review. Completed user stori
 ### Blockers:
 Some items needed final verification before being marked complete.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3e5766af-a276-4a8a-bd3b-b4447e1cbd7c" width="600" alt="Sprint 2 Meeting 5 Evidence"/>
+</p>
+
+### Additional Sprint 2 Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/184cd5c1-5f2c-4bec-a5a3-3b58f59c5bbf" width="600" alt="Additional Sprint 2 Meeting Evidence"/>
+  <img src="https://github.com/user-attachments/assets/0d239b3f-7093-4fb8-a058-01a5b2fbc55c" width="600" alt="Additional Sprint 2 Meeting Evidence"/>
+</p>
+
 # Sprint 3: Summaries
+
 ## Sprint 3 Meeting 1
 
 ### Main Points:
@@ -80,6 +145,11 @@ The team discussed Sprint 3 goals and reviewed client feedback from the previous
 
 ### Blockers:
 The team needed to understand how the new requirement affected existing code.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3baf440a-2815-45e1-9ae0-47f84b729bab" width="600" alt="Sprint 3 Meeting 1 Evidence"/>
+</p>
 
 ## Sprint 3 Meeting 2
 
@@ -89,6 +159,11 @@ The updated Sprint 3 backlog and task statuses were reviewed. The team checked t
 ### Blockers:
 Some UML diagrams needed to be updated to match the current system.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9b0caba4-5550-4f5c-9221-ef7a5e19c1fc" width="600" alt="Sprint 3 Meeting 2 Evidence"/>
+</p>
+
 ## Sprint 3 Meeting 3
 
 ### Main Points:
@@ -96,6 +171,11 @@ The team discussed client feedback on the polished UI and smooth user experience
 
 ### Blockers:
 The dashboard risked becoming overcrowded with too much information.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7f6a38f0-a129-4c17-bf68-7cd12208b45d" width="600" alt="Sprint 3 Meeting 3 Evidence"/>
+</p>
 
 ## Sprint 3 Meeting 4
 
@@ -105,6 +185,11 @@ The team discussed financial calculations, interest logic, and savings growth pr
 ### Blockers:
 Financial calculation rules needed clearer definition before full implementation.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b26ef4b0-f53d-4971-beb5-15c47af67d90" width="600" alt="Sprint 3 Meeting 4 Evidence"/>
+</p>
+
 ## Sprint 3 Meeting 5
 
 ### Main Points:
@@ -113,7 +198,13 @@ The team finalised Sprint 3 work and reviewed completed user stories. Testing, U
 ### Blockers:
 Some tasks still needed final verification before assessment.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b7a7adbe-a95a-4b61-b8ce-ad8533339ed4" width="600" alt="Sprint 3 Meeting 5 Evidence"/>
+</p>
+
 # Sprint 4: Summaries
+
 ## Sprint 4 Meeting 1
 
 ### Main Points:
@@ -121,6 +212,11 @@ The team planned the final sprint with a main focus on system reports. The final
 
 ### Blockers:
 Report user stories needed to be clearly scoped and linked to acceptance tests.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a70bfd77-fe0b-4a55-b8f6-a3b2c0b287da" width="600" alt="Sprint 4 Meeting 1 Evidence"/>
+</p>
 
 ## Sprint 4 Meeting 2
 
@@ -130,6 +226,11 @@ The team reviewed progress on the system report features. The discussion focused
 ### Blockers:
 Some reports depended on complete and consistent system data.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ebbd677f-8dc3-4691-9114-5fdd9f3ff71e" width="600" alt="Sprint 4 Meeting 2 Evidence"/>
+</p>
+
 ## Sprint 4 Meeting 3
 
 ### Main Points:
@@ -137,6 +238,11 @@ The team reviewed testing progress for report features and checked User Acceptan
 
 ### Blockers:
 Some report views needed final testing and bug fixes.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d36cb954-34b2-4ac6-81d8-19ab8b456ba0" width="600" alt="Sprint 4 Meeting 3 Evidence"/>
+</p>
 
 ## Sprint 4 Meeting 4
 
@@ -146,6 +252,11 @@ The team focused on final UI polish for the reports. Report layouts, tables, gra
 ### Blockers:
 Some report pages needed clearer empty messages and small UI improvements.
 
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/283f3bc7-d370-41e0-ac25-cea9890f3b07" width="600" alt="Sprint 4 Meeting 4 Evidence"/>
+</p>
+
 ## Sprint 4 Meeting 5
 
 ### Main Points:
@@ -153,3 +264,9 @@ The team completed final demo preparation and reviewed the final submission requ
 
 ### Blockers:
 Final documentation and board clean-up still needed to be completed before submission.
+
+### Meeting Evidence:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/40245cba-b41b-47e8-b8a1-cab13dfaf7cd" width="600" alt="Sprint 4 Meeting 5 Evidence"/>
+</p>
+
