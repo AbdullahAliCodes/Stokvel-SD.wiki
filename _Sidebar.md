@@ -12,6 +12,7 @@
 - [Product Backlog](Product-Backlog)
 - [Architectural Diagram](Architectural-Diagram)
 - [Sprint Review Demonstrations](Sprint-Review-Demonstrations)
+- [Project Plan](Project-Plan)
 ---
 
 ## 🛠️ Development & Methodology
