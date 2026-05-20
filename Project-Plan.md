@@ -72,7 +72,7 @@ Key components of the Scrum methodology and how it was integrated:
 * **Achieved Outcomes:** Successful third-party payment integration, automated cycle ledgers for tracking "Paid/Unpaid" statuses, and robust Treasurer payout management tools were delivered.
 
 ### Sprint 4: [12/05/2026 - 18/05/2026]
-* **Summary of planning:** We researched and implemented charting libraries (`recharts`) and PDF/CSV export tools. We strategized how to process complex compliance math purely on the frontend to avoid overloading the backend. We also integrated external data (SA prime lending rate) and the ML-powered health score logic.
+* **Summary of planning:** We researched and implemented charting libraries and PDF/CSV export tools. We also integrated external data (SA prime lending rate) and the ML-powered health score logic.
 * **User Stories Completed:**
   * As a Member, I want to view the current SA prime lending rate and repo rate so that I can stay informed about external financial factors.
   * As a Member, I want to view the contribution compliance per member over time report so that I can track group consistency.
