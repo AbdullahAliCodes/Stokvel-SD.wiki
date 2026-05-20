@@ -1,7 +1,9 @@
+## 🏡 Home
 - [Home](Home)
 
 ## 📚 Scrum Methodology
 - [Product Backlog](Product-Backlog)
+- [Sprint Burndown Charts](Sprint-Burndown-Charts)
 - [Sprint Retrospective Reports](Sprint-Retrospective)
 - [Sprint Review Demonstrations](Sprint-Review-Demonstrations)
 
