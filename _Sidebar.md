@@ -2,6 +2,7 @@
 
 ## 📚 Scrum Methodology
 - [Product Backlog](Product-Backlog)
+- [Sprint Backlogs](Sprint-Backlogs)
 - [Sprint Burndown Charts](Sprint-Burndown-Charts)
 - [Sprint Retrospective Reports](Sprint-Retrospective)
 - [Daily Stand-Up Summaries](Daily-Stand-Up-Summaries)
