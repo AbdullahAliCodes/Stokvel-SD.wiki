@@ -42,19 +42,46 @@ Key components of the Scrum methodology and how it was integrated:
 
 ### Sprint 1: [30/03/2026 - 13/04/2026]
 * **Summary of planning:** We established the core tech stack (React for frontend, Supabase for backend database and authentication). We planned the database schema to handle different user roles and designed the initial routing logic to ensure users land on the correct dashboard upon login.
+* **User Stories Completed:**
+  * As a non-logged-in user, I want to create an account so that I can browse available stokvels.
+  * As an admin, I want to log into the platform so that I can view my admin dashboard.
+  * As an active stokvel member, I want to log into my account so that I can track my contributions on my dashboard.
+  * As a treasurer, I want to submit an application so that I can register a stokvel with members.
 * **Achieved Outcomes:** Foundational authentication pipelines, secure login routing, and the initial Stokvel creation application were successfully deployed.
 
 ### Sprint 2: [14/04/2026 - 20/04/2026]
 * **Summary of planning:** We planned the architecture for the multi-step "Create Stokvel" wizard. We focused on data validation, ensuring strict input constraints, and established the database relationships needed for scheduling meetings and attaching agendas/minutes.
+* **User Stories Completed:**
+  * As an Admin, I want to create a new stokvel group with defined rules for members to join and collaborate.
+  * As an Admin, I want to change and setup stokvel group settings so that I can define contribution amounts, payout order, meeting frequency, and rules for transparency.
+  * As a Treasurer or Admin, I want to schedule meetings so that the group can hold regular sessions with proper planning.
+  * As a Treasurer or Admin, I want to post agendas for meetings so that members know what will be discussed.
+  * As a Treasurer or Admin, I want to record meeting minutes so that decisions and actions are documented for future reference.
+  * As a User, I want to join a public Stokvel so I can participate in community saving.
 * **Achieved Outcomes:** The comprehensive group configuration wizard, strict role delegation, meeting management system, and public group joining functionalities were fully operationalized.
 
 ### Sprint 3: [21/04/2026 - 11/05/2026]
 * **Summary of planning:** This sprint required deep technical planning regarding the integration of the Paystack API. We strategized how to handle webhooks and database writes to ensure that successful payments automatically update the cycle ledger. We also planned the logic for the payout schedule and manual flagging of missed dues.
+* **User Stories Completed:**
+  * As a Member, I want to make my monthly contributions online so that I can easily and securely settle my dues.
+  * As a Member, I want to receive notifications for upcoming meetings so that I can stay informed and participate in group discussions.
+  * As a Treasurer, I want to manually log and confirm payments so that member contributions are accurately tracked.
+  * As a Treasurer, I want to flag missed contributions so that the group has a clear record of outstanding payments.
+  * As a Treasurer, I want to manage the payout schedule so that I can update the order when members swap turns or new members join.
+  * As a Treasurer, I want to initiate payout disbursements so that the pooled funds are securely delivered to the scheduled receiver.
 * **Achieved Outcomes:** Successful third-party payment integration, automated cycle ledgers for tracking "Paid/Unpaid" statuses, and robust Treasurer payout management tools were delivered.
 
 ### Sprint 4: [12/05/2026 - 18/05/2026]
 * **Summary of planning:** We researched and implemented charting libraries (`recharts`) and PDF/CSV export tools. We strategized how to process complex compliance math purely on the frontend to avoid overloading the backend. We also integrated external data (SA prime lending rate) and the ML-powered health score logic.
+* **User Stories Completed:**
+  * As a Member, I want to view the current SA prime lending rate and repo rate so that I can stay informed about external financial factors.
+  * As a Member, I want to view the contribution compliance per member over time report so that I can track group consistency.
+  * As a Member, I want to view the payout history and upcoming projections report so that I can anticipate future distributions.
+  * As a Member, I want to view a custom report so that I can filter and analyze specific financial data relevant to me.
+  * As a Member, I want to export any report as a CSV or PDF file so that I can save or share my financial records offline.
+  * As a Member, I want to view my ML-powered health score so that I can understand my standing based on my individual contribution history and engagement patterns.
 * **Achieved Outcomes:** The interactive analytics dashboard, robust data export functionalities, final ML/Rate integrations, and overall codebase cleanup were completed, bringing the app to its final state.
+
 
 ### Project Timeline Graph to Visualise the Sprints
 
