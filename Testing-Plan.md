@@ -221,17 +221,6 @@ A representative subset is shown below. The full living catalogue is in [Test Ca
   - **Medium** — degraded UX or non-critical functionality broken
   - **Low** — cosmetic, copy, or non-blocking edge case
 
----
-
-## 11. Roles & Responsibilities
-
-| Role | Owner | Responsibilities |
-|---|---|---|
-| Test lead | TBD | Maintains this plan, ensures CI is green before merges |
-| Backend tester | TBD | Jest + supertest coverage for `backend/src/**` |
-| Frontend tester | TBD | Vitest + RTL coverage for `frontend/src/**` |
-| Manual QA | TBD | Executes E2E checklist before each release |
-| Database / Supabase reviewer | TBD | Verifies RLS policies and migrations don't break tests |
 
 ---
 
