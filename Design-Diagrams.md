@@ -39,13 +39,13 @@
 
 ## 🔁 6. Process View (Activity Diagram)
 
-Activity Diagram 1 (ACT1 — Authentication Flow)
+**Activity Diagram 1 (ACT1 — Authentication Flow)**
 Shows the step-by-step process a user goes through to register a new account or log in, including email verification, credential validation, and being routed to their role-specific dashboard.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e8059976-b0f3-4285-9e81-93b56bec58f8" width="500"/>
 </p>
 
-Activity Diagram 2 (ACT2 — Contribution Payment Flow)
+**Activity Diagram 2 (ACT2 — Contribution Payment Flow)**
 Shows how a member initiates a contribution payment through Paystack, how the system handles the webhook response, and how the Treasurer then reviews and either approves or rejects that payment.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0246b3a2-4e7c-49a0-8feb-c64aad61fcc4" width="500"/>
