@@ -62,12 +62,12 @@ Components are tested in isolation with **mocked routing, session, and API calls
 
 The whole team wrote and reviewed tests for their own features. Manual exploratory testing was shared before merges. The course tutor also tested the application during marking and demo sessions.
 
-| Role | Owner | Responsibility |
-|---|---|---|
-| Test lead | TBD | Keeps this plan current; CI green on `main` |
-| Backend | TBD | Jest/Supertest in `backend/src/**` |
-| Frontend | TBD | Vitest/RTL in `frontend/src/**` |
-| Manual QA | TBD | Smoke checklist before each demo |
+| Role| Responsibility |
+|---|---|
+| Test lead | Keeps this plan current; CI green on `main` |
+| Backend | Jest/Supertest in `backend/src/**` |
+| Frontend | Vitest/RTL in `frontend/src/**` |
+| Manual QA | Smoke checklist before each demo |
 
 ---
 
