@@ -2,7 +2,7 @@ The architectural design illustrates the overall high-level structure of the Sto
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/adbbae7a-e29e-42aa-a4a6-b112a0800db5" width="600"/>
+  <img src="https://github.com/user-attachments/assets/adbbae7a-e29e-42aa-a4a6-b112a0800db5" width="1000"/>
 </p>
 
 [Open full view](https://abdullahalicodes.github.io/Stokvel-SD/)
