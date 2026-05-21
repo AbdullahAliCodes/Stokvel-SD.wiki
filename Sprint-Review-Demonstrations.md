@@ -20,9 +20,14 @@ During the meeting, the team conducted a demonstration run of our software imple
 * Discuss initial research tasks for each team member and assign work.
 * Set initial deadlines.
 
-### Proof of Meeting
-![Sprint 1 Client Signature](https://cdn.discordapp.com/attachments/1488208086115160064/1506948215893790781/Screenshot_2026-05-21_at_11.13.50.png?ex=6a101e64&is=6a0ecce4&hm=311caf3cdb719959bc1c6da528436b556e5ced9c33bf9e3fde8f5ca64c7c94a6)
-*The meeting was concluded at 15:15.*
+---
+**Proof of Meeting**
+
+<div align="center">
+  <img src="(https://cdn.discordapp.com/attachments/1488208086115160064/1506948215893790781/Screenshot_2026-05-21_at_11.13.50.png?ex=6a101e64&is=6a0ecce4&hm=311caf3cdb719959bc1c6da528436b556e5ced9c33bf9e3fde8f5ca64c7c94a6)" width="50%" alt="Signature of Client" />
+  <p>client signature</p>
+</div>
+---*The meeting was concluded at 15:15.*
 
 ---
 
