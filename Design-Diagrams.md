@@ -67,13 +67,13 @@ Shows how a member initiates a contribution payment through Paystack, how the sy
 ---
 
 ## 🔐 7. Logical / Behavioural View (State Diagram)
-State Diagram 1 — Contribution Lifecycle
+***State Diagram 1 — Contribution Lifecycle***
 Shows every status a contribution record passes through from the moment a member initiates payment (Pending) through Paystack processing (Paid), Treasurer review (Awaiting Approval), and the final outcome of either Approved or Rejected.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/349dcddd-0d3e-49d0-9676-189f65cb225d" width="500"/>
 </p>
 
-State Diagram 2 — Member and Group Lifecycle
+***State Diagram 2 — Member and Group Lifecycle***
 Shows both the states a member moves through during their time in StokGeld (Registered, Active, Overdue, Suspended, Left) and the states a stokvel group passes through from creation (Draft) through active contribution cycles to closure (Archived).
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9c01c899-e701-459f-98bc-6dd16fb53d96" width="500"/>
