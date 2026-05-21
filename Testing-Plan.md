@@ -224,7 +224,7 @@ A representative subset is shown below. The full living catalogue is in [Test Ca
 
 ---
 
-## 12. Entry & Exit Criteria
+## 11. Entry & Exit Criteria
 
 ### Entry (begin formal test phase)
 
@@ -243,7 +243,7 @@ A representative subset is shown below. The full living catalogue is in [Test Ca
 
 ---
 
-## 13. Risks & Mitigation
+## 12. Risks & Mitigation
 
 | Risk | Likelihood | Impact | Mitigation |
 |---|---|---|---|
@@ -255,31 +255,10 @@ A representative subset is shown below. The full living catalogue is in [Test Ca
 | Codecov upload flakiness | Medium | Low | `fail_ci_if_error: false` so uploads don't block merges |
 | ESM + Jest configuration drift | Low | Medium | Pinned Node 20 LTS, `--experimental-vm-modules` flag locked in `package.json` |
 
----
 
-## 14. Release Smoke Checklist (Manual)
-
-To be run on a deployed staging or production environment before sign-off:
-
-- [ ] `GET /api/health` returns `{"status":"ok","service":"Stokvel API"}`
-- [ ] Sign up + sign in with a new email
-- [ ] Create a new stokvel via the wizard
-- [ ] Invite another email and accept the invitation
-- [ ] Schedule a future meeting and view it in the calendar
-- [ ] Record a contribution (mocked Paystack if no live key)
-- [ ] Open `MyPayout` and confirm the roster renders
-- [ ] Log out and confirm protected routes redirect to login
-- [ ] Toggle theme (light/dark) and reload — preference persists
 
 ---
 
-## 15. Change Log
-
-| Date | Author | Change |
-|---|---|---|
-| 2026-05-21 | TBD | Initial draft of testing plan |
-
----
 
 ## References
 
