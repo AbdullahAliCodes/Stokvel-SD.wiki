@@ -12,19 +12,19 @@ Shows the full domain model of StokGeld including all entities (User, Member, Tr
 
 ## 🔄 3. Process View (Sequence Diagram)
 
-**Sequence Diagram 1 (SD1 — Login and Registration)**
+***Sequence Diagram 1 (SD1 — Login and Registration)***
 Shows the time-ordered message exchanges between the user, React frontend, Express backend, Supabase Auth, and the database during account registration, login, and logout.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c18c44e3-3f07-4984-8583-8838cf5cdb84" width="500"/>
 </p>
 
-**Sequence Diagram 2 (SD2 — Contribution Payment and Treasurer Approval)**
+***Sequence Diagram 2 (SD2 — Contribution Payment and Treasurer Approval)***
 Shows the exact call sequence between the member, frontend, Express backend, Paystack API, database, and Treasurer when a contribution is paid and then reviewed for approval.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3b1e2a7a-10c8-491b-9274-2b10341d0ff3" width="500"/>
 </p>
 
-**Sequence Diagram 3 (SD3 — Health Score and Report Generation)**
+***Sequence Diagram 3 (SD3 — Health Score and Report Generation)***
 Shows how the backend collects member data, sends it to the Flask ML microservice to generate a health score, and separately how a Treasurer or Admin triggers report generation and exports it as a PDF or CSV.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ae7a6690-77a1-430c-83b2-a0af2effcd7f" width="500"/>
@@ -52,13 +52,13 @@ Shows all four system actors (Guest, Member, Treasurer, and Admin) and the speci
 
 ## 🔁 6. Process View (Activity Diagram)
 
-**Activity Diagram 1 (ACT1 — Authentication Flow)**
+***Activity Diagram 1 (ACT1 — Authentication Flow)***
 Shows the step-by-step process a user goes through to register a new account or log in, including email verification, credential validation, and being routed to their role-specific dashboard.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e8059976-b0f3-4285-9e81-93b56bec58f8" width="500"/>
 </p>
 
-**Activity Diagram 2 (ACT2 — Contribution Payment Flow)**
+***Activity Diagram 2 (ACT2 — Contribution Payment Flow)***
 Shows how a member initiates a contribution payment through Paystack, how the system handles the webhook response, and how the Treasurer then reviews and either approves or rejects that payment.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0246b3a2-4e7c-49a0-8feb-c64aad61fcc4" width="500"/>
