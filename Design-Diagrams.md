@@ -34,7 +34,7 @@ Shows how the backend collects member data, sends it to the Flask ML microservic
 ---
 
 ## 🌐 4. Physical View (Deployment Diagram)
-
+Shows how the StokGeld system is physically distributed across infrastructure nodes — the user's browser, Vercel frontend hosting, the Express backend server, Flask ML container, Supabase cloud, Paystack, and the FRED API — and the communication links between them.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/61a216ce-07a4-4493-968f-1d3863de122a" width="700"/>
 </p>
