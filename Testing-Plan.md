@@ -214,8 +214,6 @@ cd ..\backend
 npm test -- --coverage
 ```
 
-Crop the summary lines (e.g. `Tests  X passed`) for the wiki.
-
 ---
 
 ## Bug Reporting and Resolution
