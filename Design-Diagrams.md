@@ -8,6 +8,8 @@ Shows the full domain model of StokGeld including all entities (User, Member, Tr
 
 ## ⚙️ 2. Development View (Component Diagram)
 Shows the static structure of the entire StokGeld system — how the React Frontend, Express Backend, and External Services (Supabase, Paystack, Flask ML, FRED API) are organised as components and how they communicate through provided and required interfaces.
+[StokGeld_Component_FinalDiagram.drawio](https://github.com/user-attachments/files/28098112/StokGeld_Component_FinalDiagram.drawio)
+
 ---
 
 ## 🔄 3. Process View (Sequence Diagram)
