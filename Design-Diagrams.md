@@ -23,6 +23,9 @@ Shows the exact call sequence between the member, frontend, Express backend, Pay
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3b1e2a7a-10c8-491b-9274-2b10341d0ff3" width="500"/>
 </p>
+
+**Sequence Diagram 3 (SD3 — Health Score and Report Generation)**
+Shows how the backend collects member data, sends it to the Flask ML microservice to generate a health score, and separately how a Treasurer or Admin triggers report generation and exports it as a PDF or CSV.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ae7a6690-77a1-430c-83b2-a0af2effcd7f" width="500"/>
 </p>
