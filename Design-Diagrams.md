@@ -1,5 +1,5 @@
 ## 🧱 1. Logical View (Class Diagram)
-
+Shows all four system actors (Guest, Member, Treasurer, and Admin) and the specific actions each can perform within StokGeld, with inheritance arrows showing that each higher role inherits all the capabilities of the role below it.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/73058890-fda3-4aba-80fc-19f3048e69d8" width="700"/>
 </p>
