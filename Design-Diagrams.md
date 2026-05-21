@@ -12,9 +12,18 @@
 
 ## 🔄 3. Process View (Sequence Diagram)
 
+**Sequence Diagram 1 (SD1 — Login and Registration)**
+Shows the time-ordered message exchanges between the user, React frontend, Express backend, Supabase Auth, and the database during account registration, login, and logout.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c18c44e3-3f07-4984-8583-8838cf5cdb84" width="500"/>
+</p>
+
+**Sequence Diagram 2 (SD2 — Contribution Payment and Treasurer Approval)**
+Shows the exact call sequence between the member, frontend, Express backend, Paystack API, database, and Treasurer when a contribution is paid and then reviewed for approval.
+<p align="center">
   <img src="https://github.com/user-attachments/assets/3b1e2a7a-10c8-491b-9274-2b10341d0ff3" width="500"/>
+</p>
+<p align="center">
   <img src="https://github.com/user-attachments/assets/ae7a6690-77a1-430c-83b2-a0af2effcd7f" width="500"/>
 </p>
 
