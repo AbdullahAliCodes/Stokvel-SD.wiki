@@ -13,10 +13,11 @@
 ## 🔄 3. Process View (Sequence Diagram)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/94c3f82d-9da8-4c40-8ea7-7cd51cea0de4" width="500"/>
-  <img src="https://github.com/user-attachments/assets/11221640-de73-4521-8fce-fda27798f4b7" width="500"/>
-  <img src="https://github.com/user-attachments/assets/377ebbf2-d05c-4271-90d5-dc2ead46048e" width="500"/>
+  <img src="https://github.com/user-attachments/assets/c18c44e3-3f07-4984-8583-8838cf5cdb84" width="500"/>
+  <img src="https://github.com/user-attachments/assets/3b1e2a7a-10c8-491b-9274-2b10341d0ff3" width="500"/>
+  <img src="https://github.com/user-attachments/assets/ae7a6690-77a1-430c-83b2-a0af2effcd7f" width="500"/>
 </p>
+
 
 ---
 
@@ -48,9 +49,8 @@
 ## 🔐 7. Logical / Behavioural View (State Diagram)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c18c44e3-3f07-4984-8583-8838cf5cdb84" width="500"/>
-  <img src="https://github.com/user-attachments/assets/3b1e2a7a-10c8-491b-9274-2b10341d0ff3" width="500"/>
-  <img src="https://github.com/user-attachments/assets/ae7a6690-77a1-430c-83b2-a0af2effcd7f" width="500"/>
+  <img src="https://github.com/user-attachments/assets/349dcddd-0d3e-49d0-9676-189f65cb225d" width="500"/>
+  <img src="https://github.com/user-attachments/assets/9c01c899-e701-459f-98bc-6dd16fb53d96" width="500"/>
 </p>
 
 ---
