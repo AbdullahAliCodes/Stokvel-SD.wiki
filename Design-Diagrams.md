@@ -159,10 +159,8 @@ Wireframes were created early in the design process to map out the layout and st
 
 The public-facing home page. Includes the hero section with a sign-up CTA, a live feed of public stokvels that visitors can browse, testimonials, and a concepts/policies section in the footer.
 
-
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400"/>
+  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400" alt="Landing Page Wireframe"/>
 </p>
 
 ---
@@ -173,7 +171,7 @@ The public-facing home page. Includes the hero section with a sign-up CTA, a liv
 The form a Treasurer fills in to apply to create a new stokvel. Covers group name, description, stokvel type (Rotating or Fixed), contribution amount, max members, meeting frequency, payment window, visibility (public or private), group rules, and document upload.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/21a23157-fb96-43ea-9d5a-e1761eda787f" width="400"/>
+  <img src="https://github.com/user-attachments/assets/c1da4795-af9c-46e8-8020-1c1cf7be8354" width="400" alt="Stokvel Application Wireframe"/>
 </p>
 
 ---
@@ -184,7 +182,7 @@ The form a Treasurer fills in to apply to create a new stokvel. Covers group nam
 The group-level overview available to all members once a stokvel is active. Shows key stats (pool balance, member count, compliance rate, next payout), a contribution trend chart, the payout rotation order, the next meeting, announcements, the cycle ledger, and live SARB interest rates.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3c9adc74-7790-48f3-bc87-c4d6eb360b53" width="400"/>
+  <img src="https://github.com/user-attachments/assets/fd82263f-f94f-4726-a463-ef8d20f8bbec" width="400" alt="Stokvel Dashboard Wireframe"/>
 </p>
 
 ---
@@ -195,7 +193,7 @@ The group-level overview available to all members once a stokvel is active. Show
 The personal dashboard for a standard member. Includes contribution history, a quick-pay CTA (via Paystack), a trend chart with CSV export, upcoming meetings with calendar view, the financial health score (ML-powered), and shortcuts to the three analytics reports.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/15f875be-942f-492f-91e8-7ba2fdf81e02" width="400"/>
+  <img src="https://github.com/user-attachments/assets/a934b8ff-e75d-4a12-8e84-fd3faec4b9d3" width="400" alt="Member View Wireframe"/>
 </p>
 
 ---
@@ -206,7 +204,7 @@ The personal dashboard for a standard member. Includes contribution history, a q
 The Treasurer's operational panel. Covers contribution confirmation (manual and auto via webhook), flagging missed payments with escalation, the full payout schedule with edit capability, payout initiation, and access to all three reports with CSV/PDF export.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a61dc971-6c41-49ed-96a0-92ca22c55327" width="400"/>
+  <img src="https://github.com/user-attachments/assets/1eb1a225-5f46-4afe-8b20-6cc18ffae30b" width="400" alt="Treasurer View Wireframe"/>
 </p>
 
 ---
@@ -217,7 +215,7 @@ The Treasurer's operational panel. Covers contribution confirmation (manual and 
 The top-level admin view. Includes group-wide stat cards, the full members table with role assignment, upcoming meetings management, the payout schedule, group settings editing, and an open support tickets panel.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400"/>
+  <img src="https://github.com/user-attachments/assets/9c33c310-961e-45dd-97a0-1810ebb8da3e" width="400" alt="Admin Dashboard Wireframe"/>
 </p>
 
 ---
