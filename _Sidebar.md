@@ -14,7 +14,7 @@
 - [Design Diagrams](Design-Diagrams)
 - [Testing Plan](Testing-Plan)
 
-## 📚 Documentation
+## 📚 Sprint Documentation
 
 - [Sprint 1 Documentation](Sprint-1-Documentation)
 - [Sprint 2 Documentation](Sprint-2-Documentation)
