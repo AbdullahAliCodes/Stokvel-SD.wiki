@@ -12,6 +12,9 @@
 - [Project Plan](Project-Plan)
 - [Architectural Diagram](Architectural-Diagram)
 - [Design Diagrams](Design-Diagrams)
+  - [UML Diagrams](Design-Diagrams#uml-diagrams)
+  - [Wireframes](Design-Diagrams#wireframes)
+  - [Mockups](Design-Diagrams#mockups)
 - [Testing Plan](Testing-Plan)
 
 ## 📚 Sprint Documentation
