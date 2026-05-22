@@ -223,6 +223,49 @@ The top-level admin view. Includes group-wide stat cards, the full members table
 <a name="mockups"></a>
 ## Mockups
 
-High-fidelity mockups were produced after wireframing to reflect the final visual design of StokGeld — including the colour system, typography, component library, and both light and dark mode. Screenshots of the live application are included below.
+High-fidelity mockups were produced after wireframing to reflect the final visual design of StokGeld — including the colour system, typography, component library, and both light and dark mode. 
 
-> 📌 Screenshots to be added here once the final build is deployed and signed off.
+### Logo
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fd9bf394-1c65-4d1a-b0da-e2568da07e00" width="300" alt="Green Modern Money Tree Logo Design" />
+</p>
+
+### Sign Up Screen 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06a357bc-6e95-4884-987c-bb7ef76d146d" width="800" alt="Sign Up Screen" />
+</p>
+
+### Dashboard Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/779f9c0a-43a2-4a47-8be0-1bbcb4552622" width="800" alt="Dashboard Screen" />
+</p>
+
+### My Stokvels Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d27eac65-bf68-46f5-975d-4813d77a9314" width="800" alt="My Stokvels Screen" />
+</p>
+
+### Landing Page Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/be65b0db-64b3-4b8a-b460-56937d7ca8f1" width="800" alt="Landing Page Screen" />
+</p>
+
+### Financial Insights Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4d6cb475-7ab1-4884-813c-87cc7a70adeb" width="800" alt="Financial Insights Screen" />
+</p>
+
+### Help and Support Screen 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a11881ca-068d-4e73-8514-6d36eed55a8a" width="800" alt="Help and Support Screen" />
+</p>
+
+### Meetings Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4f55d1fc-5aa8-4100-a69a-452fc5fe5c44" width="800" alt="Meetings Screen" />
+</p>
+
+### Browse Public Stokvels Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0bbbe511-ee24-43bb-8d29-821f61fb3014" width="800" alt="Browse Public Stokvels Screen" />
+</p>
