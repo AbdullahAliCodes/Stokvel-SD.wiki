@@ -12,6 +12,7 @@
 - [Project Plan](Project-Plan)
 - [Architectural Diagram](Architectural-Diagram)
 - [Design Diagrams](Design-Diagrams)
+- [Testing Plan](Testing-Plan)
 
 ## 📚 Documentation
 
