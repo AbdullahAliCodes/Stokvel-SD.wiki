@@ -17,7 +17,6 @@
 ### Wireframes & Mockups
 
 - [Wireframes](#wireframes)
-  - [Landing Page](#landing-page)
   - [Stokvel Application](#stokvel-application)
   - [Stokvel Dashboard](#stokvel-dashboard)
   - [Member View](#member-view)
@@ -153,17 +152,6 @@ Wireframes were created early in the design process to map out the layout and st
 ---
 
 ## Wireframes
-
-<a name="landing-page"></a>
-### Landing Page
-
-The public-facing home page. Includes the hero section with a sign-up CTA, a live feed of public stokvels that visitors can browse, testimonials, and a concepts/policies section in the footer.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400" alt="Landing Page Wireframe"/>
-</p>
-
----
 
 <a name="stokvel-application"></a>
 ### Stokvel Application
