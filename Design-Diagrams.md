@@ -6,24 +6,24 @@
 
 ### UML Diagrams
 
-- [[1. Logical View — Class Diagram](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#logical-view-class-diagram)](#logical-view-class-diagram)
-- [[2. Development View — Component Diagram](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#development-view-component-diagram)](#development-view-component-diagram)
-- [[3. Process View — Sequence Diagrams](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#process-view-sequence-diagrams)](#process-view-sequence-diagrams)
-- [[4. Physical View — Deployment Diagram](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#physical-view-deployment-diagram)](#physical-view-deployment-diagram)
-- [[5. Scenario View — Use Case Diagram](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#scenario-view-use-case-diagram)](#scenario-view-use-case-diagram)
-- [[6. Process View — Activity Diagrams](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#process-view-activity-diagrams)](#process-view-activity-diagrams)
-- [[7. Logical / Behavioural View — State Diagrams](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#logical-behavioural-view-state-diagrams)](#logical-behavioural-view-state-diagrams)
+- [1. Logical View — Class Diagram](#logical-view-class-diagram)
+- [2. Development View — Component Diagram](#development-view-component-diagram)
+- [3. Process View — Sequence Diagrams](#process-view-sequence-diagrams)
+- [4. Physical View — Deployment Diagram](#physical-view-deployment-diagram)
+- [5. Scenario View — Use Case Diagram](#scenario-view-use-case-diagram)
+- [6. Process View — Activity Diagrams](#process-view-activity-diagrams)
+- [7. Logical / Behavioural View — State Diagrams](#logical-behavioural-view-state-diagrams)
 
-### [Wireframes](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#wireframes) & Mockups
+### Wireframes & Mockups
 
 - [Wireframes](#wireframes)
-  - [[Landing Page](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#landing-page)](#landing-page)
-  - [[Stokvel Application](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#stokvel-application)](#stokvel-application)
-  - [[Stokvel Dashboard](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#stokvel-dashboard)](#stokvel-dashboard)
-  - [[Member View](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#member-view)](#member-view)
-  - [[Treasurer View](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#treasurer-view)](#treasurer-view)
-  - [[Admin Dashboard](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#admin-dashboard)](#admin-dashboard)
-- [[Mockups](https://claude.ai/chat/a542c4db-428a-471b-8deb-73831bc54c34#mockups)](#mockups)
+  - [Landing Page](#landing-page)
+  - [Stokvel Application](#stokvel-application)
+  - [Stokvel Dashboard](#stokvel-dashboard)
+  - [Member View](#member-view)
+  - [Treasurer View](#treasurer-view)
+  - [Admin Dashboard](#admin-dashboard)
+- [Mockups](#mockups)
 
 ---
 
@@ -160,7 +160,7 @@ Wireframes were created early in the design process to map out the layout and st
 The public-facing home page. Includes the hero section with a sign-up CTA, a live feed of public stokvels that visitors can browse, testimonials, and a concepts/policies section in the footer.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400"/>
 </p>
 
 ---
@@ -171,7 +171,7 @@ The public-facing home page. Includes the hero section with a sign-up CTA, a liv
 The form a Treasurer fills in to apply to create a new stokvel. Covers group name, description, stokvel type (Rotating or Fixed), contribution amount, max members, meeting frequency, payment window, visibility (public or private), group rules, and document upload.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/21a23157-fb96-43ea-9d5a-e1761eda787f" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/21a23157-fb96-43ea-9d5a-e1761eda787f" width="400"/>
 </p>
 
 ---
@@ -182,7 +182,7 @@ The form a Treasurer fills in to apply to create a new stokvel. Covers group nam
 The group-level overview available to all members once a stokvel is active. Shows key stats (pool balance, member count, compliance rate, next payout), a contribution trend chart, the payout rotation order, the next meeting, announcements, the cycle ledger, and live SARB interest rates.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3c9adc74-7790-48f3-bc87-c4d6eb360b53" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/3c9adc74-7790-48f3-bc87-c4d6eb360b53" width="400"/>
 </p>
 
 ---
@@ -193,7 +193,7 @@ The group-level overview available to all members once a stokvel is active. Show
 The personal dashboard for a standard member. Includes contribution history, a quick-pay CTA (via Paystack), a trend chart with CSV export, upcoming meetings with calendar view, the financial health score (ML-powered), and shortcuts to the three analytics reports.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/15f875be-942f-492f-91e8-7ba2fdf81e02" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/15f875be-942f-492f-91e8-7ba2fdf81e02" width="400"/>
 </p>
 
 ---
@@ -204,7 +204,7 @@ The personal dashboard for a standard member. Includes contribution history, a q
 The Treasurer's operational panel. Covers contribution confirmation (manual and auto via webhook), flagging missed payments with escalation, the full payout schedule with edit capability, payout initiation, and access to all three reports with CSV/PDF export.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a61dc971-6c41-49ed-96a0-92ca22c55327" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/a61dc971-6c41-49ed-96a0-92ca22c55327" width="400"/>
 </p>
 
 ---
@@ -215,7 +215,7 @@ The Treasurer's operational panel. Covers contribution confirmation (manual and 
 The top-level admin view. Includes group-wide stat cards, the full members table with role assignment, upcoming meetings management, the payout schedule, group settings editing, and an open support tickets panel.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" style="max-width:200px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" width="400"/>
 </p>
 
 ---
