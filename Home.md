@@ -44,3 +44,9 @@ This wiki is your central source of truth for all project documentation. Use the
 * **Integrations:** Paystack (Payments), Nodemailer (Emails), FRED API (Market Rates)
 
 ---
+
+## 🛠️ Deep Dive & Technical Setup
+
+For a comprehensive, step-by-step breakdown of required environment variables, database schema application, demo data seeding, API health checks, and CI/CD deployment pipelines, please refer directly to our primary repository documentation:
+
+👉 **[View the full Technical README on GitHub](https://github.com/AbdullahAliCodes/Stokvel-SD#readme)**
