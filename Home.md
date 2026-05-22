@@ -1,4 +1,4 @@
-# 🏦 StokGeld Github Wiki
+# StokGeld Wiki
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fd9bf394-1c65-4d1a-b0da-e2568da07e00" width="300" alt="Green Modern Money Tree Logo Design" />
