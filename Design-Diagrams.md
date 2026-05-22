@@ -85,3 +85,16 @@ Shows both the states a member moves through during their time in StokGeld (Regi
 </p>
 
 ---
+
+<img width="1000" height="1640" alt="stokvel_application" src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" />
+
+<img width="1000" height="1920" alt="stokvel_dashboard" src="https://github.com/user-attachments/assets/21a23157-fb96-43ea-9d5a-e1761eda787f" />
+
+<img width="1000" height="1920" alt="member_view" src="https://github.com/user-attachments/assets/3c9adc74-7790-48f3-bc87-c4d6eb360b53" />
+
+<img width="1000" height="1920" alt="treasurer_view" src="https://github.com/user-attachments/assets/15f875be-942f-492f-91e8-7ba2fdf81e02" />
+
+<img width="1000" height="1880" alt="admin_dashboard" src="https://github.com/user-attachments/assets/a61dc971-6c41-49ed-96a0-92ca22c55327" />
+
+
+
