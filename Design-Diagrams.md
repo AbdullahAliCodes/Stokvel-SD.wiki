@@ -215,7 +215,7 @@ The Treasurer's operational panel. Covers contribution confirmation (manual and 
 The top-level admin view. Includes group-wide stat cards, the full members table with role assignment, upcoming meetings management, the payout schedule, group settings editing, and an open support tickets panel.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" style="max-width:480px;width:100%;"/>
+  <img src="https://github.com/user-attachments/assets/218916b6-f5d2-49cd-817d-4ea4a87ea9a5" style="max-width:200px;width:100%;"/>
 </p>
 
 ---
